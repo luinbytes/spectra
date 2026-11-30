@@ -289,7 +289,7 @@
  #include "chrome/browser/ui/tabs/tab_strip_model.h"
  #include "chrome/common/pref_names.h"
  #include "components/pref_registry/pref_registry_syncable.h"
-@@ -37,18 +41,28 @@ base::DictValue EncodeTab(const GURL& ur
+@@ -37,18 +41,29 @@ base::DictValue EncodeTab(const GURL& ur
  
  // Encodes all the pinned tabs from `browser` into `serialized_tabs`.
  void EncodePinnedTabs(BrowserWindowInterface* browser,
@@ -303,10 +303,11 @@
        break;
      }
  
-+    // Copies of a persistent pin in several windows are only reopened once.
++    // Copies of a shared pin in several windows are only reopened once.
 +    const helium_pins::HeliumPinsTabController* const controller =
 +        helium_pins::HeliumPinsTabController::From(tab);
 +    if (controller && controller->IsLinkedPin() &&
++        helium_pins::ArePersistentPinsEnabled(browser->GetProfile()) &&
 +        !pin_ids.insert(controller->pin_id()).second) {
 +      continue;
 +    }
@@ -321,7 +322,7 @@
      }
    }
  }
-@@ -68,6 +82,7 @@ std::optional<StartupTab> DecodeTab(cons
+@@ -68,6 +83,7 @@ std::optional<StartupTab> DecodeTab(cons
  void PinnedTabCodec::RegisterProfilePrefs(
      user_prefs::PrefRegistrySyncable* registry) {
    registry->RegisterListPref(prefs::kPinnedTabs);
@@ -329,7 +330,7 @@
  }
  
  // static
-@@ -78,11 +93,12 @@ void PinnedTabCodec::WritePinnedTabs(Pro
+@@ -78,11 +94,12 @@ void PinnedTabCodec::WritePinnedTabs(Pro
    }
  
    base::ListValue values;
