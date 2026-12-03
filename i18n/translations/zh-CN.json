@@ -905,6 +905,11 @@
     "message": "Helium 设置"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra 设置"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "使用默认设置"
@@ -928,6 +933,11 @@
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Helium",
     "message": "认识 Helium"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
+    "source": "Meet Spectra",
+    "message": "认识 Spectra"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -955,6 +965,11 @@
     "message": "Helium 服务提供额外功能，例如：扩展程序下载、原生 !bangs、过滤列表更新和浏览器更新。禁用后，这些功能均无法使用，但 Helium 不会发出任何网络请求。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "Helium 服务提供额外功能，例如：扩展程序下载、原生 !bangs、过滤列表更新和浏览器更新。禁用后，这些功能均无法使用，但 Spectra 不会发出任何网络请求。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "允许下载 !bangs 列表"
@@ -963,6 +978,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
     "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
     "message": "Helium 将获取一份 bangs 列表，帮助您更快地浏览互联网，例如 !w 或 !gh。禁用后，bangs 将无法使用。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Spectra 将获取一份 bangs 列表，帮助您更快地浏览互联网，例如 !w 或 !gh。禁用后，bangs 将无法使用。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -975,6 +995,11 @@
     "message": "启用后，Helium 将代理扩展程序的下载和更新，以保护您的隐私。禁用后，扩展程序的下载和更新将无法使用。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "启用后，Spectra 将代理扩展程序的下载和更新，以保护您的隐私。禁用后，扩展程序的下载和更新将无法使用。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
     "source": "Allow downloading filter lists for uBlock Origin",
     "message": "允许为 uBlock Origin 下载过滤列表"
@@ -983,6 +1008,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
     "message": "Helium 将为 uBlock Origin 获取最新的过滤列表。所有对列表的请求都会经过代理以保护您的隐私。禁用后，将从本地存储加载默认过滤列表，这些列表仅随 Helium 一起更新。可选的过滤列表将在不经过代理的情况下请求。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
+    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
+    "message": "Spectra 将为 uBlock Origin 获取最新的过滤列表。所有对列表的请求都会经过代理以保护您的隐私。禁用后，将从本地存储加载默认过滤列表，这些列表仅随 Spectra 一起更新。可选的过滤列表将在不经过代理的情况下请求。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -995,6 +1025,11 @@
     "message": "Helium 将自动检查并安装更新。这包括浏览器和组件更新。我们建议保持此设置启用，以确保您获得最新的功能和安全更新。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra 将自动检查并安装更新。这包括浏览器和组件更新。我们建议保持此设置启用，以确保您获得最新的功能和安全更新。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "允许自动更新组件"
@@ -1003,6 +1038,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium 将自动检查并安装组件更新。我们建议保持此设置启用。在 Linux 上，浏览器更新由您的发行版的软件包管理器处理。请至少每周检查一次 Helium 软件包更新。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra 将自动检查并安装组件更新。我们建议保持此设置启用。在 Linux 上，浏览器更新由您的发行版的软件包管理器处理。请至少每周检查一次 Spectra 软件包更新。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1015,6 +1055,11 @@
     "message": "Helium 将在需要时获取用于拼写检查的词典文件。禁用后，拼写检查将无法使用。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Spectra 将在需要时获取用于拼写检查的词典文件。禁用后，拼写检查将无法使用。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "使用您自己的 Helium 服务实例"
@@ -1023,6 +1068,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "您可以托管自己的 Helium 服务实例，并在浏览器中使用它来代替预托管的服务器。如果您有实例，可以在 Helium 设置中进行设置。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "您可以托管自己的 Helium 服务实例，并在浏览器中使用它来代替预托管的服务器。如果您有实例，可以在 Spectra 设置中进行设置。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1060,14 +1110,29 @@
     "message": "准备好切换到 Helium 了吗？"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "Ready to switch to Spectra?",
+    "message": "准备好切换到 Spectra 了吗？"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "将 Helium 设为我的默认浏览器。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "Make Spectra my default browser.",
+    "message": "将 Spectra 设为我的默认浏览器。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "目前只是试用 Helium。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "目前只是试用 Spectra。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1340,6 +1405,11 @@
     "message": "按您的喜好配置 Helium，并从其他浏览器导入数据。让它用起来更顺手，或直接开始浏览。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "按您的喜好配置 Spectra，并从其他浏览器导入数据。让它用起来更顺手，或直接开始浏览。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "如果您使用默认设置，Helium 服务将自动启用。"
@@ -1348,6 +1418,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "设置已完成，感谢您选择 Helium。现在，重新享受上网的乐趣吧。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "设置已完成，感谢您选择 Spectra。现在，重新享受上网的乐趣吧。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1365,9 +1440,19 @@
     "message": "更好的隐私保护、更快的速度、更舒适的体验，一键即可拥有。要默认使用 Helium 打开链接吗？"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "更好的隐私保护、更快的速度、更舒适的体验，一键即可拥有。要默认使用 Spectra 打开链接吗？"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium 没有内置密码管理器。您想从应用商店安装一个吗？"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra 没有内置密码管理器。您想从应用商店安装一个吗？"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1383,6 +1468,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "受欢迎的付费闭源密码管理器。可选择将数据存储在欧洲或美国。未经额外配置，可能无法在 Helium 中正常使用。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "受欢迎的付费闭源密码管理器。可选择将数据存储在欧洲或美国。未经额外配置，可能无法在 Spectra 中正常使用。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

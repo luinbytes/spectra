@@ -907,6 +907,11 @@
     "message": "Helium iestatīšana"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra iestatīšana"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "Izmantot noklusējumus"
@@ -930,6 +935,11 @@
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Helium",
     "message": "Iepazīstieties ar Helium"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
+    "source": "Meet Spectra",
+    "message": "Iepazīstieties ar Spectra"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -958,6 +968,11 @@
     "message": "Helium pakalpojumi nodrošina papildu funkcionalitāti, piemēram: paplašinājumu lejupielādes, vietējos !bangs, filtru sarakstu atjauninājumus un pārlūkprogrammas atjauninājumus. Kad tie ir atspējoti, neviena no šīm funkcijām nedarbosies, taču Helium neveiks nekādus tīmekļa pieprasījumus."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "Helium pakalpojumi nodrošina papildu funkcionalitāti, piemēram: paplašinājumu lejupielādes, vietējos !bangs, filtru sarakstu atjauninājumus un pārlūkprogrammas atjauninājumus. Kad tie ir atspējoti, neviena no šīm funkcijām nedarbosies, taču Spectra neveiks nekādus tīmekļa pieprasījumus."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "Atļaut !bangs saraksta lejupielādi"
@@ -966,6 +981,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
     "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
     "message": "Helium ielādēs bangs sarakstu, kas palīdz ātrāk pārlūkot internetu, piemēram, !w vai !gh. Kad atspējots, bangs nedarbosies."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Spectra ielādēs bangs sarakstu, kas palīdz ātrāk pārlūkot internetu, piemēram, !w vai !gh. Kad atspējots, bangs nedarbosies."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -978,6 +998,11 @@
     "message": "Kad iespējots, Helium novirzīs paplašinājumu lejupielādes un atjauninājumus caur starpniekserveri, lai aizsargātu jūsu privātumu. Kad atspējots, paplašinājumu lejupielāde un atjaunināšana nedarbosies."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Kad iespējots, Spectra novirzīs paplašinājumu lejupielādes un atjauninājumus caur starpniekserveri, lai aizsargātu jūsu privātumu. Kad atspējots, paplašinājumu lejupielāde un atjaunināšana nedarbosies."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
     "source": "Allow downloading filter lists for uBlock Origin",
     "message": "Atļaut filtru sarakstu lejupielādi programmai uBlock Origin"
@@ -986,6 +1011,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
     "message": "Helium ielādēs jaunus filtru sarakstus programmai uBlock Origin. Visi pieprasījumi sarakstiem tiek novirzīti caur starpniekserveri, lai aizsargātu jūsu privātumu. Kad atspējots, noklusējuma filtru saraksti tiks ielādēti no vietējās krātuves, un tie tiek atjaunināti tikai kopā ar Helium. Neobligātie filtru saraksti tiks pieprasīti bez starpniekservera."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
+    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
+    "message": "Spectra ielādēs jaunus filtru sarakstus programmai uBlock Origin. Visi pieprasījumi sarakstiem tiek novirzīti caur starpniekserveri, lai aizsargātu jūsu privātumu. Kad atspējots, noklusējuma filtru saraksti tiks ielādēti no vietējās krātuves, un tie tiek atjaunināti tikai kopā ar Spectra. Neobligātie filtru saraksti tiks pieprasīti bez starpniekservera."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -998,6 +1028,11 @@
     "message": "Helium automātiski pārbaudīs, vai ir atjauninājumi, un tos instalēs. Tas ietver pārlūkprogrammas un komponentu atjauninājumus. Iesakām atstāt šo iestatījumu iespējotu, lai nodrošinātu, ka saņemat jaunākās funkcijas un drošības atjauninājumus."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra automātiski pārbaudīs, vai ir atjauninājumi, un tos instalēs. Tas ietver pārlūkprogrammas un komponentu atjauninājumus. Iesakām atstāt šo iestatījumu iespējotu, lai nodrošinātu, ka saņemat jaunākās funkcijas un drošības atjauninājumus."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "Atļaut automātiskus komponentu atjauninājumus"
@@ -1006,6 +1041,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium automātiski pārbaudīs, vai ir komponentu atjauninājumi, un tos instalēs. Iesakām atstāt šo iestatījumu iespējotu. Operētājsistēmā Linux pārlūkprogrammas atjauninājumus pārvalda jūsu distribūcijas pakotņu pārvaldnieks. Lūdzu, pārbaudiet Helium pakotņu atjauninājumus vismaz reizi nedēļā."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra automātiski pārbaudīs, vai ir komponentu atjauninājumi, un tos instalēs. Iesakām atstāt šo iestatījumu iespējotu. Operētājsistēmā Linux pārlūkprogrammas atjauninājumus pārvalda jūsu distribūcijas pakotņu pārvaldnieks. Lūdzu, pārbaudiet Spectra pakotņu atjauninājumus vismaz reizi nedēļā."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1018,6 +1058,11 @@
     "message": "Helium pēc pieprasījuma ielādēs vārdnīcas failus, kas tiek izmantoti pareizrakstības pārbaudei. Kad atspējots, pareizrakstības pārbaude nedarbosies."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Spectra pēc pieprasījuma ielādēs vārdnīcas failus, kas tiek izmantoti pareizrakstības pārbaudei. Kad atspējots, pareizrakstības pārbaude nedarbosies."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "Izmantot savu Helium pakalpojumu instanci"
@@ -1026,6 +1071,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "Jūs varat mitināt savu Helium pakalpojumu instanci un izmantot to savā pārlūkprogrammā iepriekš mitinātā servera vietā. Ja jums tāda ir, varat to iestatīt Helium iestatījumos."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "Jūs varat mitināt savu Helium pakalpojumu instanci un izmantot to savā pārlūkprogrammā iepriekš mitinātā servera vietā. Ja jums tāda ir, varat to iestatīt Spectra iestatījumos."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1064,14 +1114,30 @@
     "feminine": "Vai esat gatava pāriet uz Helium?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "Ready to switch to Spectra?",
+    "message": "Vai esat gatavs pāriet uz Spectra?",
+    "feminine": "Vai esat gatava pāriet uz Spectra?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "Padarīt Helium par manu noklusējuma pārlūkprogrammu."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "Make Spectra my default browser.",
+    "message": "Padarīt Spectra par manu noklusējuma pārlūkprogrammu."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "Pagaidām tikai izmēģinu Helium."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "Pagaidām tikai izmēģinu Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1344,6 +1410,11 @@
     "message": "Pielāgojiet Helium savai gaumei un importējiet datus no citām pārlūkprogrammām. Iekārtojieties kā mājās vai uzreiz sāciet pārlūkošanu."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "Pielāgojiet Spectra savai gaumei un importējiet datus no citām pārlūkprogrammām. Iekārtojieties kā mājās vai uzreiz sāciet pārlūkošanu."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Ja izmantosiet noklusējuma iestatījumus, Helium pakalpojumi tiks automātiski iespējoti."
@@ -1352,6 +1423,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "Iestatīšana ir pabeigta. Paldies, ka izvēlējāties Helium. Laiks atkal izbaudīt internetu."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "Iestatīšana ir pabeigta. Paldies, ka izvēlējāties Spectra. Laiks atkal izbaudīt internetu."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1369,9 +1445,19 @@
     "message": "Labāks privātums, ātrums un ērtības. Viss ar vienu klikšķi. Vai vēlaties, lai saites pēc noklusējuma atvērtos pārlūkprogrammā Helium?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "Labāks privātums, ātrums un ērtības. Viss ar vienu klikšķi. Vai vēlaties, lai saites pēc noklusējuma atvērtos pārlūkprogrammā Spectra?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium nav iebūvēta paroļu pārvaldnieka. Vai vēlaties to instalēt no interneta veikala?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra nav iebūvēta paroļu pārvaldnieka. Vai vēlaties to instalēt no interneta veikala?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1387,6 +1473,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "Populārs maksas paroļu pārvaldnieks ar slēgtu pirmkodu. Piedāvā datu glabāšanu Eiropā vai ASV. Bez papildu konfigurēšanas var nedarboties pareizi pārlūkprogrammā Helium."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "Populārs maksas paroļu pārvaldnieks ar slēgtu pirmkodu. Piedāvā datu glabāšanu Eiropā vai ASV. Bez papildu konfigurēšanas var nedarboties pareizi pārlūkprogrammā Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

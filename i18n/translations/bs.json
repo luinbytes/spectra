@@ -906,6 +906,11 @@
     "message": "Helium postavljanje"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra postavljanje"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "Koristi zadano"
@@ -929,6 +934,11 @@
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Helium",
     "message": "Upoznajte Helium"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
+    "source": "Meet Spectra",
+    "message": "Upoznajte Spectra"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -956,6 +966,11 @@
     "message": "Helium usluge pružaju dodatne funkcionalnosti, kao što su: preuzimanja ekstenzija, izvorni !bangs, ažuriranja lista filtera i ažuriranja preglednika. Kada je onemogućeno, nijedna od ovih funkcija neće raditi, ali Helium neće slati nikakve web zahtjeve."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "Helium usluge pružaju dodatne funkcionalnosti, kao što su: preuzimanja ekstenzija, izvorni !bangs, ažuriranja lista filtera i ažuriranja preglednika. Kada je onemogućeno, nijedna od ovih funkcija neće raditi, ali Spectra neće slati nikakve web zahtjeve."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "Dozvoli preuzimanje liste !bangs"
@@ -966,6 +981,11 @@
     "message": "Helium će dohvatiti listu bangova koji vam pomažu da brže pregledavate internet, kao što su !w ili !gh. Kada je onemogućeno, bangovi neće raditi."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Spectra će dohvatiti listu bangova koji vam pomažu da brže pregledavate internet, kao što su !w ili !gh. Kada je onemogućeno, bangovi neće raditi."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
     "source": "Proxy extension downloads and updates",
     "message": "Preusmjeri preuzimanja i ažuriranja ekstenzija putem proxyja"
@@ -974,6 +994,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
     "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
     "message": "Kada je omogućeno, Helium će preusmjeriti preuzimanja i ažuriranja ekstenzija putem proxyja radi zaštite vaše privatnosti. Kada je onemogućeno, preuzimanje i ažuriranje ekstenzija neće raditi."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Kada je omogućeno, Spectra će preusmjeriti preuzimanja i ažuriranja ekstenzija putem proxyja radi zaštite vaše privatnosti. Kada je onemogućeno, preuzimanje i ažuriranje ekstenzija neće raditi."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
@@ -996,6 +1021,11 @@
     "message": "Helium će automatski provjeravati ažuriranja i instalirati ih. To uključuje ažuriranja preglednika i komponenti. Preporučujemo da ostavite ovu postavku omogućenom kako biste dobili najnovije funkcije i sigurnosna ažuriranja."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra će automatski provjeravati ažuriranja i instalirati ih. To uključuje ažuriranja preglednika i komponenti. Preporučujemo da ostavite ovu postavku omogućenom kako biste dobili najnovije funkcije i sigurnosna ažuriranja."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "Dozvoli automatska ažuriranja komponenti"
@@ -1004,6 +1034,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium će automatski provjeravati ažuriranja komponenti i instalirati ih. Preporučujemo da ostavite ovu postavku omogućenom. Na Linuxu, ažuriranja preglednika obrađuje upravitelj paketa vaše distribucije. Molimo provjeravajte ažuriranja Helium paketa barem jednom sedmično."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra će automatski provjeravati ažuriranja komponenti i instalirati ih. Preporučujemo da ostavite ovu postavku omogućenom. Na Linuxu, ažuriranja preglednika obrađuje upravitelj paketa vaše distribucije. Molimo provjeravajte ažuriranja Spectra paketa barem jednom sedmično."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1016,6 +1051,11 @@
     "message": "Helium će dohvatiti datoteke rječnika koje se koriste za provjeru pravopisa kada se to zatraži. Kada je onemogućeno, provjera pravopisa neće raditi."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Spectra će dohvatiti datoteke rječnika koje se koriste za provjeru pravopisa kada se to zatraži. Kada je onemogućeno, provjera pravopisa neće raditi."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "Koristite vlastitu instancu Helium usluga"
@@ -1024,6 +1064,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "Možete hostati vlastitu instancu Helium usluga i koristiti je u pregledniku umjesto unaprijed hostanog servera. Ako je imate, možete je postaviti u Helium postavkama."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "Možete hostati vlastitu instancu Helium usluga i koristiti je u pregledniku umjesto unaprijed hostanog servera. Ako je imate, možete je postaviti u Spectra postavkama."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1061,14 +1106,29 @@
     "message": "Spremni za prelazak na Helium?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "Ready to switch to Spectra?",
+    "message": "Spremni za prelazak na Spectra?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "Postavi Helium kao moj zadani preglednik."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "Make Spectra my default browser.",
+    "message": "Postavi Spectra kao moj zadani preglednik."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "Za sada samo isprobavam Helium."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "Za sada samo isprobavam Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1341,6 +1401,11 @@
     "message": "Prilagodite Helium svom ukusu i uvezite podatke iz drugih preglednika. Uredite ga tako da se osjećate kao kod kuće ili odmah počnite pregledati."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "Prilagodite Spectra svom ukusu i uvezite podatke iz drugih preglednika. Uredite ga tako da se osjećate kao kod kuće ili odmah počnite pregledati."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Ako koristite podrazumijevane postavke, Helium usluge će se automatski uključiti."
@@ -1349,6 +1414,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "Postavljanje je završeno, hvala vam što ste odabrali Helium. Vrijeme je da ponovo uživate u internetu."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "Postavljanje je završeno, hvala vam što ste odabrali Spectra. Vrijeme je da ponovo uživate u internetu."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1366,9 +1436,19 @@
     "message": "Bolja privatnost, brzina i udobnost. Sve jednim klikom. Želite li da se linkovi podrazumijevano otvaraju u pregledniku Helium?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "Bolja privatnost, brzina i udobnost. Sve jednim klikom. Želite li da se linkovi podrazumijevano otvaraju u pregledniku Spectra?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium nema ugrađeni upravitelj lozinki. Želite li ga instalirati iz Web Storea?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra nema ugrađeni upravitelj lozinki. Želite li ga instalirati iz Web Storea?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1384,6 +1464,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "Popularan, plaćeni upravitelj lozinki zatvorenog koda. Nudi pohranu podataka u Evropi ili SAD-u. Možda neće ispravno raditi u pregledniku Helium bez dodatnog podešavanja."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "Popularan, plaćeni upravitelj lozinki zatvorenog koda. Nudi pohranu podataka u Evropi ili SAD-u. Možda neće ispravno raditi u pregledniku Spectra bez dodatnog podešavanja."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

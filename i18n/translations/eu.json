@@ -907,6 +907,11 @@
     "message": "Helium-en konfigurazioa"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra-ren konfigurazioa"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "Erabili lehenetsiak"
@@ -930,6 +935,11 @@
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Helium",
     "message": "Ezagutu Helium"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
+    "source": "Meet Spectra",
+    "message": "Ezagutu Spectra"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -957,6 +967,11 @@
     "message": "Helium-en zerbitzuek funtzionalitate gehigarria eskaintzen dute, hala nola: luzapenen deskargak, jatorrizko !bang-ak, iragazki-zerrenden eguneratzeak eta nabigatzailearen eguneratzeak. Desgaituta dagoenean, eginbide horietako bat ere ez du funtzionatuko, baina Helium-ek ez du web-eskaerarik egingo."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "Helium-en zerbitzuek funtzionalitate gehigarria eskaintzen dute, hala nola: luzapenen deskargak, jatorrizko !bang-ak, iragazki-zerrenden eguneratzeak eta nabigatzailearen eguneratzeak. Desgaituta dagoenean, eginbide horietako bat ere ez du funtzionatuko, baina Spectra-k ez du web-eskaerarik egingo."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "Baimendu !bang-en zerrenda deskargatzea"
@@ -965,6 +980,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
     "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
     "message": "Helium-ek Interneten bizkorrago nabigatzen laguntzen duten bang-en zerrenda bat eskuratuko du, hala nola !w edo !gh. Desgaituta dagoenean, bang-ek ez dute funtzionatuko."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Spectra-k Interneten bizkorrago nabigatzen laguntzen duten bang-en zerrenda bat eskuratuko du, hala nola !w edo !gh. Desgaituta dagoenean, bang-ek ez dute funtzionatuko."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -977,6 +997,11 @@
     "message": "Gaituta dagoenean, Helium-ek luzapenen deskargak eta eguneratzeak proxy bidez bideratuko ditu zure pribatutasuna babesteko. Desgaituta dagoenean, luzapenak deskargatzeak eta eguneratzeak ez du funtzionatuko."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Gaituta dagoenean, Spectra-k luzapenen deskargak eta eguneratzeak proxy bidez bideratuko ditu zure pribatutasuna babesteko. Desgaituta dagoenean, luzapenak deskargatzeak eta eguneratzeak ez du funtzionatuko."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
     "source": "Allow downloading filter lists for uBlock Origin",
     "message": "Baimendu uBlock Origin-erako iragazki-zerrendak deskargatzea"
@@ -985,6 +1010,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
     "message": "Helium-ek iragazki-zerrenda berriak eskuratuko ditu uBlock Origin-erako. Zerrendetarako eskaera guztiak proxy bidez bideratzen dira zure pribatutasuna babesteko. Desgaituta dagoenean, iragazki-zerrenda lehenetsiak biltegiratze lokaletik kargatuko dira, eta horiek Helium-ekin batera soilik eguneratzen dira. Aukerako iragazki-zerrendak proxyrik gabe eskatuko dira."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
+    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
+    "message": "Spectra-k iragazki-zerrenda berriak eskuratuko ditu uBlock Origin-erako. Zerrendetarako eskaera guztiak proxy bidez bideratzen dira zure pribatutasuna babesteko. Desgaituta dagoenean, iragazki-zerrenda lehenetsiak biltegiratze lokaletik kargatuko dira, eta horiek Spectra-rekin batera soilik eguneratzen dira. Aukerako iragazki-zerrendak proxyrik gabe eskatuko dira."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -997,6 +1027,11 @@
     "message": "Helium-ek automatikoki egiaztatuko ditu eguneratzeak eta instalatuko ditu. Honek nabigatzailearen eta osagaien eguneratzeak barne hartzen ditu. Ezarpen hau gaituta mantentzea gomendatzen dizugu, azken eginbideak eta segurtasun-eguneratzeak jasotzen dituzula ziurtatzeko."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra-k automatikoki egiaztatuko ditu eguneratzeak eta instalatuko ditu. Honek nabigatzailearen eta osagaien eguneratzeak barne hartzen ditu. Ezarpen hau gaituta mantentzea gomendatzen dizugu, azken eginbideak eta segurtasun-eguneratzeak jasotzen dituzula ziurtatzeko."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "Baimendu osagaien eguneratze automatikoak"
@@ -1005,6 +1040,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium-ek automatikoki egiaztatuko ditu osagaien eguneratzeak eta instalatuko ditu. Ezarpen hau gaituta mantentzea gomendatzen dizugu. Linux-en, nabigatzailearen eguneratzeak zure banaketaren pakete-kudeatzaileak kudeatzen ditu. Egiaztatu Helium paketearen eguneratzeak gutxienez astero."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra-k automatikoki egiaztatuko ditu osagaien eguneratzeak eta instalatuko ditu. Ezarpen hau gaituta mantentzea gomendatzen dizugu. Linux-en, nabigatzailearen eguneratzeak zure banaketaren pakete-kudeatzaileak kudeatzen ditu. Egiaztatu Spectra paketearen eguneratzeak gutxienez astero."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1017,6 +1057,11 @@
     "message": "Helium-ek ortografia egiaztatzeko erabiltzen diren hiztegi-fitxategiak eskuratuko ditu eskatzen direnean. Desgaituta dagoenean, ortografia-egiaztapenak ez du funtzionatuko."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Spectra-k ortografia egiaztatzeko erabiltzen diren hiztegi-fitxategiak eskuratuko ditu eskatzen direnean. Desgaituta dagoenean, ortografia-egiaztapenak ez du funtzionatuko."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "Erabili Helium-en zerbitzuen zure instantzia propioa"
@@ -1025,6 +1070,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "Helium-en zerbitzuen instantzia propio bat ostata dezakezu eta zure nabigatzailean erabili aurrez ostatatutako zerbitzariaren ordez. Bat baduzu, Helium-en ezarpenetan konfigura dezakezu."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "Helium-en zerbitzuen instantzia propio bat ostata dezakezu eta zure nabigatzailean erabili aurrez ostatatutako zerbitzariaren ordez. Bat baduzu, Spectra-ren ezarpenetan konfigura dezakezu."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1062,14 +1112,29 @@
     "message": "Helium-era aldatzeko prest?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "Ready to switch to Spectra?",
+    "message": "Spectra-ra aldatzeko prest?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "Ezarri Helium nire nabigatzaile lehenetsi gisa."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "Make Spectra my default browser.",
+    "message": "Ezarri Spectra nire nabigatzaile lehenetsi gisa."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "Oraingoz Helium probatzen ari naiz besterik ez."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "Oraingoz Spectra probatzen ari naiz besterik ez."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1342,6 +1407,11 @@
     "message": "Konfiguratu Helium zure gustura eta inportatu beste nabigatzaileetako datuak. Moldatu etxean bezala sentitzeko edo hasi zuzenean nabigatzen."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "Konfiguratu Spectra zure gustura eta inportatu beste nabigatzaileetako datuak. Moldatu etxean bezala sentitzeko edo hasi zuzenean nabigatzen."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Ezarpen lehenetsiak erabiltzen badituzu, Helium-en zerbitzuak automatikoki gaituko dira."
@@ -1350,6 +1420,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "Konfigurazioa osatu da, eskerrik asko Helium aukeratzeagatik. Internetaz berriro gozatzeko garaia da."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "Konfigurazioa osatu da, eskerrik asko Spectra aukeratzeagatik. Internetaz berriro gozatzeko garaia da."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1367,9 +1442,19 @@
     "message": "Pribatutasun, abiadura eta erosotasun hobeak. Dena klik bakarrean. Estekak modu lehenetsian Helium-en irekitzea nahi duzu?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "Pribatutasun, abiadura eta erosotasun hobeak. Dena klik bakarrean. Estekak modu lehenetsian Spectra-ren irekitzea nahi duzu?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium-ek ez du pasahitz-kudeatzaile integraturik. Web Store-tik bat instalatu nahi duzu?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra-k ez du pasahitz-kudeatzaile integraturik. Web Store-tik bat instalatu nahi duzu?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1385,6 +1470,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "Pasahitz-kudeatzaile ezaguna, ordainpekoa eta kode itxikoa. Datuak Europan edo AEBetan gordetzeko aukera eskaintzen du. Baliteke Helium-ekin behar bezala ez funtzionatzea konfigurazio gehigarririk gabe."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "Pasahitz-kudeatzaile ezaguna, ordainpekoa eta kode itxikoa. Datuak Europan edo AEBetan gordetzeko aukera eskaintzen du. Baliteke Spectra-rekin behar bezala ez funtzionatzea konfigurazio gehigarririk gabe."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

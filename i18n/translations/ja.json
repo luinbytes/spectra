@@ -905,6 +905,11 @@
     "message": "Helium のセットアップ"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra のセットアップ"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "既定値を使用"
@@ -928,6 +933,11 @@
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Helium",
     "message": "Helium のご紹介"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
+    "source": "Meet Spectra",
+    "message": "Spectra のご紹介"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -955,6 +965,11 @@
     "message": "Helium サービスは、拡張機能のダウンロード、ネイティブ !bangs、フィルターリストの更新、ブラウザの更新などの追加機能を提供します。無効にすると、これらの機能はいずれも動作しませんが、Helium はウェブリクエストを一切行いません。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "Helium サービスは、拡張機能のダウンロード、ネイティブ !bangs、フィルターリストの更新、ブラウザの更新などの追加機能を提供します。無効にすると、これらの機能はいずれも動作しませんが、Spectra はウェブリクエストを一切行いません。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "!bangs リストのダウンロードを許可する"
@@ -963,6 +978,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
     "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
     "message": "Helium は、!w や !gh など、インターネットをより速く閲覧するのに役立つ bangs のリストを取得します。無効にすると、bangs は動作しません。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Spectra は、!w や !gh など、インターネットをより速く閲覧するのに役立つ bangs のリストを取得します。無効にすると、bangs は動作しません。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -975,6 +995,11 @@
     "message": "有効にすると、Helium はプライバシー保護のため、拡張機能のダウンロードと更新をプロキシ経由で行います。無効にすると、拡張機能のダウンロードと更新は動作しません。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "有効にすると、Spectra はプライバシー保護のため、拡張機能のダウンロードと更新をプロキシ経由で行います。無効にすると、拡張機能のダウンロードと更新は動作しません。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
     "source": "Allow downloading filter lists for uBlock Origin",
     "message": "uBlock Origin のフィルターリストのダウンロードを許可する"
@@ -983,6 +1008,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
     "message": "Helium は uBlock Origin の最新のフィルターリストを取得します。リストへのすべてのリクエストは、プライバシー保護のためプロキシ経由で行われます。無効にすると、既定のフィルターリストがローカルストレージから読み込まれ、これらは Helium の更新時にのみ更新されます。オプションのフィルターリストは、プロキシを経由せずにリクエストされます。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
+    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
+    "message": "Spectra は uBlock Origin の最新のフィルターリストを取得します。リストへのすべてのリクエストは、プライバシー保護のためプロキシ経由で行われます。無効にすると、既定のフィルターリストがローカルストレージから読み込まれ、これらは Spectra の更新時にのみ更新されます。オプションのフィルターリストは、プロキシを経由せずにリクエストされます。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -995,6 +1025,11 @@
     "message": "Helium は自動的に更新を確認してインストールします。これにはブラウザとコンポーネントの更新が含まれます。最新の機能とセキュリティ更新を確実に入手するため、この設定を有効のままにすることをおすすめします。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra は自動的に更新を確認してインストールします。これにはブラウザとコンポーネントの更新が含まれます。最新の機能とセキュリティ更新を確実に入手するため、この設定を有効のままにすることをおすすめします。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "コンポーネントの自動更新を許可する"
@@ -1003,6 +1038,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium は自動的にコンポーネントの更新を確認してインストールします。この設定は有効のままにすることをおすすめします。Linux では、ブラウザの更新はお使いのディストリビューションのパッケージマネージャーによって処理されます。少なくとも週に一度は Helium パッケージの更新を確認してください。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra は自動的にコンポーネントの更新を確認してインストールします。この設定は有効のままにすることをおすすめします。Linux では、ブラウザの更新はお使いのディストリビューションのパッケージマネージャーによって処理されます。少なくとも週に一度は Spectra パッケージの更新を確認してください。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1015,6 +1055,11 @@
     "message": "Helium は、必要に応じてスペルチェックに使用される辞書ファイルを取得します。無効にすると、スペルチェックは動作しません。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Spectra は、必要に応じてスペルチェックに使用される辞書ファイルを取得します。無効にすると、スペルチェックは動作しません。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "独自の Helium サービスインスタンスを使用する"
@@ -1023,6 +1068,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "Helium サービスの独自インスタンスをホストし、事前にホストされたサーバーの代わりにブラウザで使用できます。お持ちの場合は、Helium の設定で指定できます。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "Helium サービスの独自インスタンスをホストし、事前にホストされたサーバーの代わりにブラウザで使用できます。お持ちの場合は、Spectra の設定で指定できます。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1060,14 +1110,29 @@
     "message": "Helium に切り替える準備はできましたか？"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "Ready to switch to Spectra?",
+    "message": "Spectra に切り替える準備はできましたか？"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "Helium を既定のブラウザにする。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "Make Spectra my default browser.",
+    "message": "Spectra を既定のブラウザにする。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "今はまだ Helium を試すだけ。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "今はまだ Spectra を試すだけ。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1340,6 +1405,11 @@
     "message": "Helium をお好みに合わせて設定し、他のブラウザからデータをインポートしましょう。使い慣れた環境に整えることも、すぐに閲覧を始めることもできます。"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "Spectra をお好みに合わせて設定し、他のブラウザからデータをインポートしましょう。使い慣れた環境に整えることも、すぐに閲覧を始めることもできます。"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "既定の設定を使用すると、Helium サービスが自動的に有効になります。"
@@ -1348,6 +1418,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "セットアップが完了しました。Helium をお選びいただきありがとうございます。インターネットをもう一度楽しみましょう。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "セットアップが完了しました。Spectra をお選びいただきありがとうございます。インターネットをもう一度楽しみましょう。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1365,9 +1440,19 @@
     "message": "より優れたプライバシー、速さ、快適さをワンクリックで。リンクを既定で Helium で開くようにしますか？"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "より優れたプライバシー、速さ、快適さをワンクリックで。リンクを既定で Spectra で開くようにしますか？"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium にはパスワードマネージャーが組み込まれていません。ウェブストアからインストールしますか？"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra にはパスワードマネージャーが組み込まれていません。ウェブストアからインストールしますか？"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1383,6 +1468,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "人気があり、有料でクローズドソースのパスワードマネージャー。データの保存先はヨーロッパまたは米国から選べます。追加の設定をしないと、Helium で正しく動作しない場合があります。"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "人気があり、有料でクローズドソースのパスワードマネージャー。データの保存先はヨーロッパまたは米国から選べます。追加の設定をしないと、Spectra で正しく動作しない場合があります。"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

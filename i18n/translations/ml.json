@@ -905,6 +905,11 @@
     "message": "Helium സജ്ജീകരണം"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra സജ്ജീകരണം"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "ഡിഫോൾട്ടുകൾ ഉപയോഗിക്കുക"
@@ -928,6 +933,11 @@
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Helium",
     "message": "Helium പരിചയപ്പെടൂ"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
+    "source": "Meet Spectra",
+    "message": "Spectra പരിചയപ്പെടൂ"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -955,6 +965,11 @@
     "message": "Helium സേവനങ്ങൾ അധിക പ്രവർത്തനക്ഷമത നൽകുന്നു, ഉദാഹരണത്തിന്: വിപുലീകരണ ഡൗൺലോഡുകൾ, നേറ്റീവ് !bangs, ഫിൽട്ടർ ലിസ്റ്റ് അപ്ഡേറ്റുകൾ, ബ്രൗസർ അപ്ഡേറ്റുകൾ. പ്രവർത്തനരഹിതമാക്കുമ്പോൾ, ഈ ഫീച്ചറുകളൊന്നും പ്രവർത്തിക്കില്ല, പക്ഷേ Helium ഒരു വെബ് അഭ്യർത്ഥനയും നടത്തില്ല."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "Helium സേവനങ്ങൾ അധിക പ്രവർത്തനക്ഷമത നൽകുന്നു, ഉദാഹരണത്തിന്: വിപുലീകരണ ഡൗൺലോഡുകൾ, നേറ്റീവ് !bangs, ഫിൽട്ടർ ലിസ്റ്റ് അപ്ഡേറ്റുകൾ, ബ്രൗസർ അപ്ഡേറ്റുകൾ. പ്രവർത്തനരഹിതമാക്കുമ്പോൾ, ഈ ഫീച്ചറുകളൊന്നും പ്രവർത്തിക്കില്ല, പക്ഷേ Spectra ഒരു വെബ് അഭ്യർത്ഥനയും നടത്തില്ല."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "!bangs ലിസ്റ്റ് ഡൗൺലോഡ് ചെയ്യാൻ അനുവദിക്കുക"
@@ -965,6 +980,11 @@
     "message": "!w അല്ലെങ്കിൽ !gh പോലുള്ള, ഇന്റർനെറ്റ് വേഗത്തിൽ ബ്രൗസ് ചെയ്യാൻ സഹായിക്കുന്ന bangs-ന്റെ ഒരു ലിസ്റ്റ് Helium ലഭ്യമാക്കും. പ്രവർത്തനരഹിതമാക്കുമ്പോൾ, bangs പ്രവർത്തിക്കില്ല."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "!w അല്ലെങ്കിൽ !gh പോലുള്ള, ഇന്റർനെറ്റ് വേഗത്തിൽ ബ്രൗസ് ചെയ്യാൻ സഹായിക്കുന്ന bangs-ന്റെ ഒരു ലിസ്റ്റ് Spectra ലഭ്യമാക്കും. പ്രവർത്തനരഹിതമാക്കുമ്പോൾ, bangs പ്രവർത്തിക്കില്ല."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
     "source": "Proxy extension downloads and updates",
     "message": "വിപുലീകരണ ഡൗൺലോഡുകളും അപ്ഡേറ്റുകളും പ്രോക്സി ചെയ്യുക"
@@ -973,6 +993,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
     "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
     "message": "പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, നിങ്ങളുടെ സ്വകാര്യത പരിരക്ഷിക്കാൻ Helium വിപുലീകരണ ഡൗൺലോഡുകളും അപ്ഡേറ്റുകളും പ്രോക്സി ചെയ്യും. പ്രവർത്തനരഹിതമാക്കുമ്പോൾ, വിപുലീകരണങ്ങൾ ഡൗൺലോഡ് ചെയ്യുന്നതും അപ്ഡേറ്റ് ചെയ്യുന്നതും പ്രവർത്തിക്കില്ല."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, നിങ്ങളുടെ സ്വകാര്യത പരിരക്ഷിക്കാൻ Spectra വിപുലീകരണ ഡൗൺലോഡുകളും അപ്ഡേറ്റുകളും പ്രോക്സി ചെയ്യും. പ്രവർത്തനരഹിതമാക്കുമ്പോൾ, വിപുലീകരണങ്ങൾ ഡൗൺലോഡ് ചെയ്യുന്നതും അപ്ഡേറ്റ് ചെയ്യുന്നതും പ്രവർത്തിക്കില്ല."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
@@ -995,6 +1020,11 @@
     "message": "Helium സ്വയമേവ അപ്ഡേറ്റുകൾ പരിശോധിച്ച് ഇൻസ്റ്റാൾ ചെയ്യും. ഇതിൽ ബ്രൗസർ, കമ്പോണന്റ് അപ്ഡേറ്റുകൾ ഉൾപ്പെടുന്നു. ഏറ്റവും പുതിയ ഫീച്ചറുകളും സുരക്ഷാ അപ്ഡേറ്റുകളും നിങ്ങൾക്ക് ലഭിക്കുന്നുവെന്ന് ഉറപ്പാക്കാൻ ഈ ക്രമീകരണം പ്രവർത്തനക്ഷമമായി നിലനിർത്താൻ ഞങ്ങൾ ശുപാർശ ചെയ്യുന്നു."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra സ്വയമേവ അപ്ഡേറ്റുകൾ പരിശോധിച്ച് ഇൻസ്റ്റാൾ ചെയ്യും. ഇതിൽ ബ്രൗസർ, കമ്പോണന്റ് അപ്ഡേറ്റുകൾ ഉൾപ്പെടുന്നു. ഏറ്റവും പുതിയ ഫീച്ചറുകളും സുരക്ഷാ അപ്ഡേറ്റുകളും നിങ്ങൾക്ക് ലഭിക്കുന്നുവെന്ന് ഉറപ്പാക്കാൻ ഈ ക്രമീകരണം പ്രവർത്തനക്ഷമമായി നിലനിർത്താൻ ഞങ്ങൾ ശുപാർശ ചെയ്യുന്നു."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "സ്വയമേവയുള്ള കമ്പോണന്റ് അപ്ഡേറ്റുകൾ അനുവദിക്കുക"
@@ -1003,6 +1033,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium സ്വയമേവ കമ്പോണന്റ് അപ്ഡേറ്റുകൾ പരിശോധിച്ച് ഇൻസ്റ്റാൾ ചെയ്യും. ഈ ക്രമീകരണം പ്രവർത്തനക്ഷമമായി നിലനിർത്താൻ ഞങ്ങൾ ശുപാർശ ചെയ്യുന്നു. Linux-ൽ, ബ്രൗസർ അപ്ഡേറ്റുകൾ നിങ്ങളുടെ ഡിസ്ട്രോയുടെ പാക്കേജ് മാനേജർ കൈകാര്യം ചെയ്യുന്നു. കുറഞ്ഞത് ആഴ്ചയിലൊരിക്കലെങ്കിലും Helium പാക്കേജ് അപ്ഡേറ്റുകൾ പരിശോധിക്കുക."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra സ്വയമേവ കമ്പോണന്റ് അപ്ഡേറ്റുകൾ പരിശോധിച്ച് ഇൻസ്റ്റാൾ ചെയ്യും. ഈ ക്രമീകരണം പ്രവർത്തനക്ഷമമായി നിലനിർത്താൻ ഞങ്ങൾ ശുപാർശ ചെയ്യുന്നു. Linux-ൽ, ബ്രൗസർ അപ്ഡേറ്റുകൾ നിങ്ങളുടെ ഡിസ്ട്രോയുടെ പാക്കേജ് മാനേജർ കൈകാര്യം ചെയ്യുന്നു. കുറഞ്ഞത് ആഴ്ചയിലൊരിക്കലെങ്കിലും Spectra പാക്കേജ് അപ്ഡേറ്റുകൾ പരിശോധിക്കുക."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1015,6 +1050,11 @@
     "message": "അഭ്യർത്ഥിക്കുമ്പോൾ സ്പെൽ ചെക്കിംഗിനായി ഉപയോഗിക്കുന്ന നിഘണ്ടു ഫയലുകൾ Helium ലഭ്യമാക്കും. പ്രവർത്തനരഹിതമാക്കുമ്പോൾ, സ്പെൽ ചെക്കിംഗ് പ്രവർത്തിക്കില്ല."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "അഭ്യർത്ഥിക്കുമ്പോൾ സ്പെൽ ചെക്കിംഗിനായി ഉപയോഗിക്കുന്ന നിഘണ്ടു ഫയലുകൾ Spectra ലഭ്യമാക്കും. പ്രവർത്തനരഹിതമാക്കുമ്പോൾ, സ്പെൽ ചെക്കിംഗ് പ്രവർത്തിക്കില്ല."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "Helium സേവനങ്ങളുടെ നിങ്ങളുടെ സ്വന്തം ഇൻസ്റ്റൻസ് ഉപയോഗിക്കുക"
@@ -1023,6 +1063,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "പ്രീ-ഹോസ്റ്റ് ചെയ്ത സെർവറിന് പകരം നിങ്ങൾക്ക് Helium സേവനങ്ങളുടെ നിങ്ങളുടെ സ്വന്തം ഇൻസ്റ്റൻസ് ഹോസ്റ്റ് ചെയ്ത് നിങ്ങളുടെ ബ്രൗസറിൽ ഉപയോഗിക്കാം. നിങ്ങൾക്ക് ഒന്നുണ്ടെങ്കിൽ, Helium ക്രമീകരണങ്ങളിൽ അത് സജ്ജീകരിക്കാം."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "പ്രീ-ഹോസ്റ്റ് ചെയ്ത സെർവറിന് പകരം നിങ്ങൾക്ക് Helium സേവനങ്ങളുടെ നിങ്ങളുടെ സ്വന്തം ഇൻസ്റ്റൻസ് ഹോസ്റ്റ് ചെയ്ത് നിങ്ങളുടെ ബ്രൗസറിൽ ഉപയോഗിക്കാം. നിങ്ങൾക്ക് ഒന്നുണ്ടെങ്കിൽ, Spectra ക്രമീകരണങ്ങളിൽ അത് സജ്ജീകരിക്കാം."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1065,9 +1110,19 @@
     "message": "Helium എന്റെ ഡിഫോൾട്ട് ബ്രൗസർ ആക്കുക."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "Make Spectra my default browser.",
+    "message": "Spectra എന്റെ ഡിഫോൾട്ട് ബ്രൗസർ ആക്കുക."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "തൽക്കാലം Helium പരീക്ഷിക്കുന്നു മാത്രം."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "തൽക്കാലം Spectra പരീക്ഷിക്കുന്നു മാത്രം."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1340,6 +1395,11 @@
     "message": "നിങ്ങളുടെ അഭിരുചിക്കനുസരിച്ച് Helium സജ്ജീകരിച്ച് മറ്റ് ബ്രൗസറുകളിൽ നിന്ന് ഡാറ്റ ഇറക്കുമതി ചെയ്യുക. നിങ്ങൾക്ക് ഇണങ്ങുന്ന രീതിയിലാക്കുക, അല്ലെങ്കിൽ നേരിട്ട് ബ്രൗസിംഗ് ആരംഭിക്കുക."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "നിങ്ങളുടെ അഭിരുചിക്കനുസരിച്ച് Spectra സജ്ജീകരിച്ച് മറ്റ് ബ്രൗസറുകളിൽ നിന്ന് ഡാറ്റ ഇറക്കുമതി ചെയ്യുക. നിങ്ങൾക്ക് ഇണങ്ങുന്ന രീതിയിലാക്കുക, അല്ലെങ്കിൽ നേരിട്ട് ബ്രൗസിംഗ് ആരംഭിക്കുക."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "നിങ്ങൾ ഡിഫോൾട്ടുകൾ ഉപയോഗിക്കുകയാണെങ്കിൽ, Helium സേവനങ്ങൾ സ്വയമേവ പ്രവർത്തനക്ഷമമാകും."
@@ -1348,6 +1408,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "സജ്ജീകരണം പൂർത്തിയായി, Helium തിരഞ്ഞെടുത്തതിന് നന്ദി. ഇന്റർനെറ്റ് വീണ്ടും ആസ്വദിക്കാനുള്ള സമയമായി."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "സജ്ജീകരണം പൂർത്തിയായി, Spectra തിരഞ്ഞെടുത്തതിന് നന്ദി. ഇന്റർനെറ്റ് വീണ്ടും ആസ്വദിക്കാനുള്ള സമയമായി."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
