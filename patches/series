@@ -397,3 +397,4 @@ helium/ui/exclusive-access-bubble.patch
 helium/ui/hide-page-actions-flag.patch
 
 spectra/branding.patch
+spectra/crash-reporter-product-name.patch
