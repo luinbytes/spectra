@@ -932,7 +932,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Spectra",
-    "message": "Upoznajte Spectra"
+    "message": "Upoznajte Spectru"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -1004,11 +1004,6 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
     "message": "Helium će dohvatiti svježe filtarske popise za uBlock Origin. Svi zahtjevi za popisima usmjeravaju se putem proxyja radi zaštite vaše privatnosti. Kada je onemogućeno, zadani filtarski popisi učitat će se iz lokalne pohrane te se ažuriraju samo uz Helium. Neobavezni filtarski popisi zatražit će se bez proxyja."
-  },
-  {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
-    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
-    "message": "Spectra će dohvatiti svježe filtarske popise za uBlock Origin. Svi zahtjevi za popisima usmjeravaju se putem proxyja radi zaštite vaše privatnosti. Kada je onemogućeno, zadani filtarski popisi učitat će se iz lokalne pohrane te se ažuriraju samo uz Spectra. Neobavezni filtarski popisi zatražit će se bez proxyja."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -1109,8 +1104,8 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
     "source": "Ready to switch to Spectra?",
-    "message": "Spremni za prelazak na Spectra?",
-    "feminine": "Spremne za prelazak na Spectra?"
+    "message": "Spremni za prelazak na Spectru?",
+    "feminine": "Spremne za prelazak na Spectru?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
@@ -1120,7 +1115,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Spectra my default browser.",
-    "message": "Postavi Spectra kao moj zadani preglednik."
+    "message": "Postavi Spectru kao moj zadani preglednik."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
@@ -1130,7 +1125,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Spectra for now.",
-    "message": "Zasad samo isprobavam Spectra."
+    "message": "Zasad samo isprobavam Spectru."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1403,11 +1398,6 @@
     "message": "Prilagodite Helium svom ukusu i uvezite podatke iz drugih preglednika. Uredite ga tako da se osjećate kao kod kuće ili odmah počnite pregledavati."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Prilagodite Spectra svom ukusu i uvezite podatke iz drugih preglednika. Uredite ga tako da se osjećate kao kod kuće ili odmah počnite pregledavati."
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Ako koristite zadane postavke, Helium usluge automatski će se uključiti."
@@ -1420,7 +1410,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
-    "message": "Postavljanje je dovršeno. Hvala vam što ste odabrali Spectra. Vrijeme je da ponovno uživate u internetu."
+    "message": "Postavljanje je dovršeno. Hvala vam što ste odabrali Spectru. Vrijeme je da ponovno uživate u internetu."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",

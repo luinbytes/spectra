@@ -1093,7 +1093,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
     "source": "Ready to switch to Spectra?",
-    "message": "Připraveni přejít na Spectra?"
+    "message": "Připraveni přejít na Spectru?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
@@ -1103,7 +1103,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Spectra my default browser.",
-    "message": "Nastavit Spectra jako můj výchozí prohlížeč."
+    "message": "Nastavit Spectru jako můj výchozí prohlížeč."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
@@ -1113,7 +1113,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Spectra for now.",
-    "message": "Zatím jen zkouším Spectra."
+    "message": "Zatím jen zkouším Spectru."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1386,11 +1386,6 @@
     "message": "Nastavte si Helium podle svého vkusu a importujte data z jiných prohlížečů. Přizpůsobte si ho, abyste se cítili jako doma, nebo rovnou začněte prohlížet web."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Nastavte si Spectra podle svého vkusu a importujte data z jiných prohlížečů. Přizpůsobte si ho, abyste se cítili jako doma, nebo rovnou začněte prohlížet web."
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Pokud použijete výchozí nastavení, služby Helium se automaticky zapnou."
@@ -1403,7 +1398,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
-    "message": "Nastavení je dokončeno, děkujeme, že jste si vybrali Spectra. Je čas si zase užívat internet."
+    "message": "Nastavení je dokončeno, děkujeme, že jste si vybrali Spectru. Je čas si zase užívat internet."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",

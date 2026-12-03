@@ -907,7 +907,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
     "source": "Spectra Setup",
-    "message": "Konfiguracja Spectra"
+    "message": "Konfiguracja przeglądarki Spectra"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
@@ -937,7 +937,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Spectra",
-    "message": "Poznaj Spectra"
+    "message": "Poznaj Spectrę"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -1013,7 +1013,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
-    "message": "Spectra pobierze aktualne listy filtrów dla uBlock Origin. Wszystkie żądania dotyczące list są pośredniczone, aby chronić Twoją prywatność. Po wyłączeniu domyślne listy filtrów będą ładowane z pamięci lokalnej i aktualizowane tylko wraz z Spectra. Opcjonalne listy filtrów będą pobierane bez pośrednictwa."
+    "message": "Spectra pobierze aktualne listy filtrów dla uBlock Origin. Wszystkie żądania dotyczące list są pośredniczone, aby chronić Twoją prywatność. Po wyłączeniu domyślne listy filtrów będą ładowane z pamięci lokalnej i aktualizowane tylko wraz z przeglądarką Spectra. Opcjonalne listy filtrów będą pobierane bez pośrednictwa."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -1073,7 +1073,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
-    "message": "Możesz hostować własną instancję usług Helium i używać jej w przeglądarce zamiast wstępnie hostowanego serwera. Jeśli ją masz, możesz ją ustawić w ustawieniach Spectra."
+    "message": "Możesz hostować własną instancję usług Helium i używać jej w przeglądarce zamiast wstępnie hostowanego serwera. Jeśli ją masz, możesz ją ustawić w ustawieniach przeglądarki Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1114,8 +1114,8 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
     "source": "Ready to switch to Spectra?",
-    "message": "Gotowy na przejście na Spectra?",
-    "feminine": "Gotowa na przejście na Spectra?"
+    "message": "Gotowy na przejście na Spectrę?",
+    "feminine": "Gotowa na przejście na Spectrę?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
@@ -1125,7 +1125,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Spectra my default browser.",
-    "message": "Ustaw Spectra jako moją domyślną przeglądarkę."
+    "message": "Ustaw Spectrę jako moją domyślną przeglądarkę."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
@@ -1135,7 +1135,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Spectra for now.",
-    "message": "Na razie tylko wypróbowuję Spectra."
+    "message": "Na razie tylko wypróbowuję Spectrę."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1410,7 +1410,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
     "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Dostosuj Spectra do swoich upodobań i zaimportuj dane z innych przeglądarek. Poczuj się jak u siebie lub od razu zacznij przeglądać."
+    "message": "Dostosuj Spectrę do swoich upodobań i zaimportuj dane z innych przeglądarek. Poczuj się jak u siebie lub od razu zacznij przeglądać."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
@@ -1425,7 +1425,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
-    "message": "Konfiguracja zakończona. Dziękujemy za wybór Spectra. Czas znów cieszyć się internetem."
+    "message": "Konfiguracja zakończona. Dziękujemy za wybór przeglądarki Spectra. Czas znów cieszyć się internetem."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1445,7 +1445,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
     "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
-    "message": "Lepsza prywatność, szybkość i wygoda. Wszystko jednym kliknięciem. Chcesz, aby linki domyślnie otwierały się w Spectra?"
+    "message": "Lepsza prywatność, szybkość i wygoda. Wszystko jednym kliknięciem. Chcesz, aby linki domyślnie otwierały się w przeglądarce Spectra?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
@@ -1475,7 +1475,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
-    "message": "Popularny, płatny menedżer haseł o zamkniętym kodzie źródłowym. Oferuje przechowywanie danych w Europie lub USA. Bez dodatkowej konfiguracji może nie działać poprawnie z Spectra."
+    "message": "Popularny, płatny menedżer haseł o zamkniętym kodzie źródłowym. Oferuje przechowywanie danych w Europie lub USA. Bez dodatkowej konfiguracji może nie działać poprawnie z przeglądarką Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

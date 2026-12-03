@@ -1113,30 +1113,14 @@
     "feminine": "Pasiruošusios pereiti prie Helium?"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
-    "source": "Ready to switch to Spectra?",
-    "message": "Pasiruošę pereiti prie Spectra?",
-    "feminine": "Pasiruošusios pereiti prie Spectra?"
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "Padaryti Helium mano numatytąja naršykle."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
-    "source": "Make Spectra my default browser.",
-    "message": "Padaryti Spectra mano numatytąja naršykle."
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "Kol kas tik išbandau Helium."
-  },
-  {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
-    "source": "Just trying Spectra for now.",
-    "message": "Kol kas tik išbandau Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1410,11 +1394,6 @@
     "message": "Pritaikykite Helium pagal savo skonį ir importuokite duomenis iš kitų naršyklių. Įsikurkite kaip namuose arba iškart pradėkite naršyti."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Pritaikykite Spectra pagal savo skonį ir importuokite duomenis iš kitų naršyklių. Įsikurkite kaip namuose arba iškart pradėkite naršyti."
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Jei naudosite numatytuosius nustatymus, Helium paslaugos bus įjungtos automatiškai."
@@ -1423,11 +1402,6 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "Sąranka baigta. Dėkojame, kad pasirinkote Helium. Laikas vėl mėgautis internetu."
-  },
-  {
-    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
-    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
-    "message": "Sąranka baigta. Dėkojame, kad pasirinkote Spectra. Laikas vėl mėgautis internetu."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",

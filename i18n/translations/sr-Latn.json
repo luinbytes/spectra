@@ -938,7 +938,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Spectra",
-    "message": "Upoznajte Spectra"
+    "message": "Upoznajte Spectru"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -1115,8 +1115,8 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
     "source": "Ready to switch to Spectra?",
-    "message": "Spremni da pređete na Spectra?",
-    "feminine": "Spremne da pređete na Spectra?"
+    "message": "Spremni da pređete na Spectru?",
+    "feminine": "Spremne da pređete na Spectru?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
@@ -1126,7 +1126,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Spectra my default browser.",
-    "message": "Postavi Spectra kao moj podrazumevani pregledač."
+    "message": "Postavi Spectru kao moj podrazumevani pregledač."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
@@ -1136,7 +1136,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Spectra for now.",
-    "message": "Za sada samo isprobavam Spectra."
+    "message": "Za sada samo isprobavam Spectru."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1409,11 +1409,6 @@
     "message": "Podesite Helium po svom ukusu i uvezite podatke iz drugih pregledača. Uredite ga tako da se osećate kao kod kuće ili odmah počnite da pregledate veb."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Podesite Spectra po svom ukusu i uvezite podatke iz drugih pregledača. Uredite ga tako da se osećate kao kod kuće ili odmah počnite da pregledate veb."
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Ako koristite podrazumevana podešavanja, Helium usluge će biti automatski omogućene."
@@ -1426,7 +1421,7 @@
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
-    "message": "Podešavanje je završeno. Hvala vam što ste izabrali Spectra. Vreme je da ponovo uživate u internetu."
+    "message": "Podešavanje je završeno. Hvala vam što ste izabrali Spectru. Vreme je da ponovo uživate u internetu."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",

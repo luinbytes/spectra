@@ -937,11 +937,6 @@
     "message": "Iepazīstieties ar Helium"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
-    "source": "Meet Spectra",
-    "message": "Iepazīstieties ar Spectra"
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
     "source": "Ready to browse?",
     "message": "Vai esat gatavs pārlūkot?",
@@ -1011,11 +1006,6 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
     "message": "Helium ielādēs jaunus filtru sarakstus programmai uBlock Origin. Visi pieprasījumi sarakstiem tiek novirzīti caur starpniekserveri, lai aizsargātu jūsu privātumu. Kad atspējots, noklusējuma filtru saraksti tiks ielādēti no vietējās krātuves, un tie tiek atjaunināti tikai kopā ar Helium. Neobligātie filtru saraksti tiks pieprasīti bez starpniekservera."
-  },
-  {
-    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
-    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
-    "message": "Spectra ielādēs jaunus filtru sarakstus programmai uBlock Origin. Visi pieprasījumi sarakstiem tiek novirzīti caur starpniekserveri, lai aizsargātu jūsu privātumu. Kad atspējots, noklusējuma filtru saraksti tiks ielādēti no vietējās krātuves, un tie tiek atjaunināti tikai kopā ar Spectra. Neobligātie filtru saraksti tiks pieprasīti bez starpniekservera."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -1114,30 +1104,14 @@
     "feminine": "Vai esat gatava pāriet uz Helium?"
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
-    "source": "Ready to switch to Spectra?",
-    "message": "Vai esat gatavs pāriet uz Spectra?",
-    "feminine": "Vai esat gatava pāriet uz Spectra?"
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "Padarīt Helium par manu noklusējuma pārlūkprogrammu."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
-    "source": "Make Spectra my default browser.",
-    "message": "Padarīt Spectra par manu noklusējuma pārlūkprogrammu."
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "Pagaidām tikai izmēģinu Helium."
-  },
-  {
-    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
-    "source": "Just trying Spectra for now.",
-    "message": "Pagaidām tikai izmēģinu Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1410,11 +1384,6 @@
     "message": "Pielāgojiet Helium savai gaumei un importējiet datus no citām pārlūkprogrammām. Iekārtojieties kā mājās vai uzreiz sāciet pārlūkošanu."
   },
   {
-    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Pielāgojiet Spectra savai gaumei un importējiet datus no citām pārlūkprogrammām. Iekārtojieties kā mājās vai uzreiz sāciet pārlūkošanu."
-  },
-  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Ja izmantosiet noklusējuma iestatījumus, Helium pakalpojumi tiks automātiski iespējoti."
@@ -1423,11 +1392,6 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "Iestatīšana ir pabeigta. Paldies, ka izvēlējāties Helium. Laiks atkal izbaudīt internetu."
-  },
-  {
-    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
-    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
-    "message": "Iestatīšana ir pabeigta. Paldies, ka izvēlējāties Spectra. Laiks atkal izbaudīt internetu."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
