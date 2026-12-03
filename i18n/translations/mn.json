@@ -905,6 +905,11 @@
     "message": "Helium Тохиргоо"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra Тохиргоо"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "Анхдагчийг ашиглах"
@@ -955,6 +960,11 @@
     "message": "Helium үйлчилгээ нь өргөтгөл татах, уугуул !bang, шүүлтүүрийн жагсаалтын шинэчлэлт, хөтчийн шинэчлэлт зэрэг нэмэлт функцийг олгодог. Идэвхгүй үед эдгээр функцүүдийн аль нь ч ажиллахгүй, гэхдээ Helium ямар ч вэб хүсэлт илгээхгүй."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "Helium үйлчилгээ нь өргөтгөл татах, уугуул !bang, шүүлтүүрийн жагсаалтын шинэчлэлт, хөтчийн шинэчлэлт зэрэг нэмэлт функцийг олгодог. Идэвхгүй үед эдгээр функцүүдийн аль нь ч ажиллахгүй, гэхдээ Spectra ямар ч вэб хүсэлт илгээхгүй."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "!bang жагсаалт татахыг зөвшөөрөх"
@@ -965,6 +975,11 @@
     "message": "Helium нь !w эсвэл !gh зэрэг интернэтийг илүү хурдан үзэхэд туслах bang-уудын жагсаалтыг татаж авна. Идэвхгүй үед bang ажиллахгүй."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Spectra нь !w эсвэл !gh зэрэг интернэтийг илүү хурдан үзэхэд туслах bang-уудын жагсаалтыг татаж авна. Идэвхгүй үед bang ажиллахгүй."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
     "source": "Proxy extension downloads and updates",
     "message": "Өргөтгөл татах болон шинэчлэлтийг прокси хийх"
@@ -973,6 +988,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
     "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
     "message": "Идэвхжсэн үед Helium таны нууцлалыг хамгаалахын тулд өргөтгөл татах болон шинэчлэлтийг прокси хийнэ. Идэвхгүй үед өргөтгөл татах болон шинэчлэх боломжгүй."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Идэвхжсэн үед Spectra таны нууцлалыг хамгаалахын тулд өргөтгөл татах болон шинэчлэлтийг прокси хийнэ. Идэвхгүй үед өргөтгөл татах болон шинэчлэх боломжгүй."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
@@ -995,6 +1015,11 @@
     "message": "Helium нь шинэчлэлтийг автоматаар шалгаж, суулгана. Үүнд хөтчийн болон бүрэлдэхүүн хэсгийн шинэчлэлт багтана. Хамгийн сүүлийн үеийн функц болон аюулгүй байдлын шинэчлэлтийг авахын тулд энэ тохиргоог идэвхтэй байлгахыг зөвлөж байна."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra нь шинэчлэлтийг автоматаар шалгаж, суулгана. Үүнд хөтчийн болон бүрэлдэхүүн хэсгийн шинэчлэлт багтана. Хамгийн сүүлийн үеийн функц болон аюулгүй байдлын шинэчлэлтийг авахын тулд энэ тохиргоог идэвхтэй байлгахыг зөвлөж байна."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "Бүрэлдэхүүн хэсгийн автомат шинэчлэлтийг зөвшөөрөх"
@@ -1005,6 +1030,11 @@
     "message": "Helium нь бүрэлдэхүүн хэсгийн шинэчлэлтийг автоматаар шалгаж, суулгана. Энэ тохиргоог идэвхтэй байлгахыг зөвлөж байна. Linux дээр хөтчийн шинэчлэлтийг таны дистрибативын багц менежер зохицуулдаг. Helium багцын шинэчлэлтийг долоо хоногт дор хаяж нэг удаа шалгана уу."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra нь бүрэлдэхүүн хэсгийн шинэчлэлтийг автоматаар шалгаж, суулгана. Энэ тохиргоог идэвхтэй байлгахыг зөвлөж байна. Linux дээр хөтчийн шинэчлэлтийг таны дистрибативын багц менежер зохицуулдаг. Spectra багцын шинэчлэлтийг долоо хоногт дор хаяж нэг удаа шалгана уу."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
     "source": "Allow downloading dictionary files for spell checking",
     "message": "Зөв бичгийн шалгалтад зориулсан толь бичгийн файл татахыг зөвшөөрөх"
@@ -1013,6 +1043,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
     "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
     "message": "Helium нь хүсэлт гаргах үед зөв бичгийн шалгалтад ашиглагддаг толь бичгийн файлуудыг татаж авна. Идэвхгүй үед зөв бичгийн шалгалт ажиллахгүй."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Spectra нь хүсэлт гаргах үед зөв бичгийн шалгалтад ашиглагддаг толь бичгийн файлуудыг татаж авна. Идэвхгүй үед зөв бичгийн шалгалт ажиллахгүй."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
@@ -1058,6 +1093,11 @@
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
     "source": "Ready to switch to Helium?",
     "message": "Helium руу шилжихэд бэлэн үү?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "Ready to switch to Spectra?",
+    "message": "Spectra руу шилжихэд бэлэн үү?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",

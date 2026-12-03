@@ -905,6 +905,11 @@
     "message": "ການຕັ້ງຄ່າ Helium"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "ການຕັ້ງຄ່າ Spectra"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "ໃຊ້ຄ່າເລີ່ມຕົ້ນ"
@@ -928,6 +933,11 @@
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Helium",
     "message": "ຮູ້ຈັກ Helium"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
+    "source": "Meet Spectra",
+    "message": "ຮູ້ຈັກ Spectra"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -955,6 +965,11 @@
     "message": "ບໍລິການ Helium ໃຫ້ຟັງຊັນເພີ່ມເຕີມ, ເຊັ່ນ: ການດາວໂຫລດສ່ວນຂະຫຍາຍ, !bangs ໃນຕົວ, ການອັບເດດລາຍການຕົວກອງ, ແລະ ການອັບເດດບຣາວເຊີ. ເມື່ອປິດການໃຊ້ງານ, ບໍ່ມີຄຸນສົມບັດເຫຼົ່ານີ້ຈະເຮັດວຽກ, ແຕ່ Helium ຈະບໍ່ສົ່ງຄຳຮ້ອງຂໍເວັບໃດໆ."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "ບໍລິການ Helium ໃຫ້ຟັງຊັນເພີ່ມເຕີມ, ເຊັ່ນ: ການດາວໂຫລດສ່ວນຂະຫຍາຍ, !bangs ໃນຕົວ, ການອັບເດດລາຍການຕົວກອງ, ແລະ ການອັບເດດບຣາວເຊີ. ເມື່ອປິດການໃຊ້ງານ, ບໍ່ມີຄຸນສົມບັດເຫຼົ່ານີ້ຈະເຮັດວຽກ, ແຕ່ Spectra ຈະບໍ່ສົ່ງຄຳຮ້ອງຂໍເວັບໃດໆ."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "ອະນຸຍາດການດາວໂຫລດລາຍການ !bangs"
@@ -963,6 +978,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
     "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
     "message": "Helium ຈະດຶງລາຍການ bangs ທີ່ຊ່ວຍໃຫ້ທ່ານທ່ອງອິນເຕີເນັດໄວຂຶ້ນ, ເຊັ່ນ !w ຫຼື !gh. ເມື່ອປິດການໃຊ້ງານ, bangs ຈະບໍ່ເຮັດວຽກ."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Spectra ຈະດຶງລາຍການ bangs ທີ່ຊ່ວຍໃຫ້ທ່ານທ່ອງອິນເຕີເນັດໄວຂຶ້ນ, ເຊັ່ນ !w ຫຼື !gh. ເມື່ອປິດການໃຊ້ງານ, bangs ຈະບໍ່ເຮັດວຽກ."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -975,6 +995,11 @@
     "message": "ເມື່ອເປີດການໃຊ້ງານ, Helium ຈະໃຊ້ພຣັອກຊີສຳລັບການດາວໂຫລດ ແລະ ອັບເດດສ່ວນຂະຫຍາຍເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ເມື່ອປິດການໃຊ້ງານ, ການດາວໂຫລດ ແລະ ອັບເດດສ່ວນຂະຫຍາຍຈະບໍ່ເຮັດວຽກ."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "ເມື່ອເປີດການໃຊ້ງານ, Spectra ຈະໃຊ້ພຣັອກຊີສຳລັບການດາວໂຫລດ ແລະ ອັບເດດສ່ວນຂະຫຍາຍເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ເມື່ອປິດການໃຊ້ງານ, ການດາວໂຫລດ ແລະ ອັບເດດສ່ວນຂະຫຍາຍຈະບໍ່ເຮັດວຽກ."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
     "source": "Allow downloading filter lists for uBlock Origin",
     "message": "ອະນຸຍາດການດາວໂຫລດລາຍການຕົວກອງສຳລັບ uBlock Origin"
@@ -983,6 +1008,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
     "message": "Helium ຈະດຶງລາຍການຕົວກອງໃໝ່ສຳລັບ uBlock Origin. ຄຳຮ້ອງຂໍທັງໝົດໄປຫາລາຍການແມ່ນຖືກໃຊ້ຜ່ານພຣັອກຊີເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ເມື່ອປິດການໃຊ້ງານ, ລາຍການຕົວກອງເລີ່ມຕົ້ນຈະຖືກໂຫລດຈາກບ່ອນເກັບຮັກສາໃນເຄື່ອງ, ຊຶ່ງຈະຖືກອັບເດດພ້ອມກັບ Helium ເທົ່ານັ້ນ. ລາຍການຕົວກອງທາງເລືອກຈະຖືກຮ້ອງຂໍໂດຍບໍ່ຜ່ານພຣັອກຊີ."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
+    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
+    "message": "Spectra ຈະດຶງລາຍການຕົວກອງໃໝ່ສຳລັບ uBlock Origin. ຄຳຮ້ອງຂໍທັງໝົດໄປຫາລາຍການແມ່ນຖືກໃຊ້ຜ່ານພຣັອກຊີເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ເມື່ອປິດການໃຊ້ງານ, ລາຍການຕົວກອງເລີ່ມຕົ້ນຈະຖືກໂຫລດຈາກບ່ອນເກັບຮັກສາໃນເຄື່ອງ, ຊຶ່ງຈະຖືກອັບເດດພ້ອມກັບ Spectra ເທົ່ານັ້ນ. ລາຍການຕົວກອງທາງເລືອກຈະຖືກຮ້ອງຂໍໂດຍບໍ່ຜ່ານພຣັອກຊີ."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -995,6 +1025,11 @@
     "message": "Helium ຈະກວດຫາການອັບເດດ ແລະ ຕິດຕັ້ງພວກມັນໂດຍອັດຕະໂນມັດ. ນີ້ລວມເຖິງການອັບເດດບຣາວເຊີ ແລະ ອົງປະກອບ. ພວກເຮົາແນະນຳໃຫ້ເປີດການຕັ້ງຄ່ານີ້ໄວ້ເພື່ອຮັບປະກັນວ່າທ່ານໄດ້ຮັບຄຸນສົມບັດ ແລະ ການອັບເດດຄວາມປອດໄພຫຼ້າສຸດ."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra ຈະກວດຫາການອັບເດດ ແລະ ຕິດຕັ້ງພວກມັນໂດຍອັດຕະໂນມັດ. ນີ້ລວມເຖິງການອັບເດດບຣາວເຊີ ແລະ ອົງປະກອບ. ພວກເຮົາແນະນຳໃຫ້ເປີດການຕັ້ງຄ່ານີ້ໄວ້ເພື່ອຮັບປະກັນວ່າທ່ານໄດ້ຮັບຄຸນສົມບັດ ແລະ ການອັບເດດຄວາມປອດໄພຫຼ້າສຸດ."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "ອະນຸຍາດການອັບເດດອົງປະກອບໂດຍອັດຕະໂນມັດ"
@@ -1003,6 +1038,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium ຈະກວດຫາການອັບເດດອົງປະກອບ ແລະ ຕິດຕັ້ງພວກມັນໂດຍອັດຕະໂນມັດ. ພວກເຮົາແນະນຳໃຫ້ເປີດການຕັ້ງຄ່ານີ້ໄວ້. ໃນ Linux, ການອັບເດດບຣາວເຊີແມ່ນຈັດການໂດຍຕົວຈັດການແພັກເກັດຂອງດິສໂທຣຂອງທ່ານ. ກະລຸນາກວດຫາການອັບເດດແພັກເກັດ Helium ຢ່າງໜ້ອຍທຸກອາທິດ."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra ຈະກວດຫາການອັບເດດອົງປະກອບ ແລະ ຕິດຕັ້ງພວກມັນໂດຍອັດຕະໂນມັດ. ພວກເຮົາແນະນຳໃຫ້ເປີດການຕັ້ງຄ່ານີ້ໄວ້. ໃນ Linux, ການອັບເດດບຣາວເຊີແມ່ນຈັດການໂດຍຕົວຈັດການແພັກເກັດຂອງດິສໂທຣຂອງທ່ານ. ກະລຸນາກວດຫາການອັບເດດແພັກເກັດ Spectra ຢ່າງໜ້ອຍທຸກອາທິດ."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1015,6 +1055,11 @@
     "message": "Helium ຈະດຶງໄຟລ໌ວັດຈະນານຸກົມທີ່ໃຊ້ສຳລັບການກວດຄຳສະກົດເມື່ອຮ້ອງຂໍ. ເມື່ອປິດການໃຊ້ງານ, ການກວດຄຳສະກົດຈະບໍ່ເຮັດວຽກ."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Spectra ຈະດຶງໄຟລ໌ວັດຈະນານຸກົມທີ່ໃຊ້ສຳລັບການກວດຄຳສະກົດເມື່ອຮ້ອງຂໍ. ເມື່ອປິດການໃຊ້ງານ, ການກວດຄຳສະກົດຈະບໍ່ເຮັດວຽກ."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "ໃຊ້ອິນສະແຕນຂອງບໍລິການ Helium ຂອງທ່ານເອງ"
@@ -1023,6 +1068,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "ທ່ານສາມາດໂຮສອິນສະແຕນຂອງບໍລິການ Helium ຂອງທ່ານເອງ ແລະ ໃຊ້ມັນໃນບຣາວເຊີຂອງທ່ານແທນເຊີບເວີທີ່ໂຮສໄວ້ລ່ວງໜ້າ. ຖ້າທ່ານມີ, ທ່ານສາມາດຕັ້ງມັນໃນການຕັ້ງຄ່າ Helium."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "ທ່ານສາມາດໂຮສອິນສະແຕນຂອງບໍລິການ Helium ຂອງທ່ານເອງ ແລະ ໃຊ້ມັນໃນບຣາວເຊີຂອງທ່ານແທນເຊີບເວີທີ່ໂຮສໄວ້ລ່ວງໜ້າ. ຖ້າທ່ານມີ, ທ່ານສາມາດຕັ້ງມັນໃນການຕັ້ງຄ່າ Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1060,14 +1110,29 @@
     "message": "ພ້ອມປ່ຽນໄປໃຊ້ Helium ແລ້ວບໍ?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "Ready to switch to Spectra?",
+    "message": "ພ້ອມປ່ຽນໄປໃຊ້ Spectra ແລ້ວບໍ?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "ຕັ້ງ Helium ເປັນບຣາວເຊີເລີ່ມຕົ້ນຂອງຂ້ອຍ."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "Make Spectra my default browser.",
+    "message": "ຕັ້ງ Spectra ເປັນບຣາວເຊີເລີ່ມຕົ້ນຂອງຂ້ອຍ."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "ພຽງແຕ່ລອງໃຊ້ Helium ໃນຕອນນີ້."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "ພຽງແຕ່ລອງໃຊ້ Spectra ໃນຕອນນີ້."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1340,6 +1405,11 @@
     "message": "ຕັ້ງຄ່າ Helium ໃຫ້ກົງກັບຄວາມມັກຂອງທ່ານ ແລະ ນຳເຂົ້າຂໍ້ມູນຈາກບຣາວເຊີອື່ນ. ປັບແຕ່ງໃຫ້ຮູ້ສຶກຄຸ້ນເຄີຍຄືຢູ່ບ້ານ ຫຼື ເລີ່ມທ່ອງເວັບໄດ້ທັນທີ."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "ຕັ້ງຄ່າ Spectra ໃຫ້ກົງກັບຄວາມມັກຂອງທ່ານ ແລະ ນຳເຂົ້າຂໍ້ມູນຈາກບຣາວເຊີອື່ນ. ປັບແຕ່ງໃຫ້ຮູ້ສຶກຄຸ້ນເຄີຍຄືຢູ່ບ້ານ ຫຼື ເລີ່ມທ່ອງເວັບໄດ້ທັນທີ."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "ຖ້າທ່ານໃຊ້ຄ່າເລີ່ມຕົ້ນ, ບໍລິການ Helium ຈະຖືກເປີດໃຊ້ອັດຕະໂນມັດ."
@@ -1348,6 +1418,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "ການຕັ້ງຄ່າສຳເລັດແລ້ວ, ຂອບໃຈທີ່ເລືອກ Helium. ໄດ້ເວລາເພີດເພີນກັບອິນເຕີເນັດອີກຄັ້ງ."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "ການຕັ້ງຄ່າສຳເລັດແລ້ວ, ຂອບໃຈທີ່ເລືອກ Spectra. ໄດ້ເວລາເພີດເພີນກັບອິນເຕີເນັດອີກຄັ້ງ."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1365,9 +1440,19 @@
     "message": "ຄວາມເປັນສ່ວນຕົວ, ຄວາມໄວ ແລະ ຄວາມສະດວກທີ່ດີຂຶ້ນ. ທັງໝົດນີ້ໃນຄລິກດຽວ. ທ່ານຕ້ອງການໃຫ້ລິ້ງເປີດໃນ Helium ເປັນຄ່າເລີ່ມຕົ້ນບໍ?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "ຄວາມເປັນສ່ວນຕົວ, ຄວາມໄວ ແລະ ຄວາມສະດວກທີ່ດີຂຶ້ນ. ທັງໝົດນີ້ໃນຄລິກດຽວ. ທ່ານຕ້ອງການໃຫ້ລິ້ງເປີດໃນ Spectra ເປັນຄ່າເລີ່ມຕົ້ນບໍ?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium ບໍ່ມີຕົວຈັດການລະຫັດຜ່ານໃນຕົວ. ທ່ານຕ້ອງການຕິດຕັ້ງຈາກ Web Store ບໍ?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra ບໍ່ມີຕົວຈັດການລະຫັດຜ່ານໃນຕົວ. ທ່ານຕ້ອງການຕິດຕັ້ງຈາກ Web Store ບໍ?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1383,6 +1468,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "ຕົວຈັດການລະຫັດຜ່ານແບບໂຄສ໌ຊອດທີ່ນິຍົມ ແລະ ເສຍເງິນ. ເລືອກເກັບຂໍ້ມູນໃນເອີຣົບ ຫຼື ສະຫະລັດໄດ້. ອາດເຮັດວຽກກັບ Helium ໄດ້ບໍ່ຖືກຕ້ອງ ຖ້າບໍ່ມີການຕັ້ງຄ່າເພີ່ມເຕີມ."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "ຕົວຈັດການລະຫັດຜ່ານແບບໂຄສ໌ຊອດທີ່ນິຍົມ ແລະ ເສຍເງິນ. ເລືອກເກັບຂໍ້ມູນໃນເອີຣົບ ຫຼື ສະຫະລັດໄດ້. ອາດເຮັດວຽກກັບ Spectra ໄດ້ບໍ່ຖືກຕ້ອງ ຖ້າບໍ່ມີການຕັ້ງຄ່າເພີ່ມເຕີມ."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

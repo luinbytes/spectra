@@ -905,6 +905,11 @@
     "message": "Helium அமைவு"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra அமைவு"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "இயல்புநிலைகளைப் பயன்படுத்து"
@@ -955,6 +960,11 @@
     "message": "நீட்டிப்பு பதிவிறக்கங்கள், நேட்டிவ் !bangs, வடிப்பான் பட்டியல் புதுப்பிப்புகள் மற்றும் உலாவி புதுப்பிப்புகள் போன்ற கூடுதல் செயல்பாட்டை Helium சேவைகள் வழங்குகின்றன. முடக்கப்பட்டால், இந்த அம்சங்கள் எதுவும் வேலை செய்யாது, ஆனால் Helium எந்த வலைக் கோரிக்கைகளையும் செய்யாது."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "நீட்டிப்பு பதிவிறக்கங்கள், நேட்டிவ் !bangs, வடிப்பான் பட்டியல் புதுப்பிப்புகள் மற்றும் உலாவி புதுப்பிப்புகள் போன்ற கூடுதல் செயல்பாட்டை Helium சேவைகள் வழங்குகின்றன. முடக்கப்பட்டால், இந்த அம்சங்கள் எதுவும் வேலை செய்யாது, ஆனால் Spectra எந்த வலைக் கோரிக்கைகளையும் செய்யாது."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "!bangs பட்டியலைப் பதிவிறக்க அனுமதி"
@@ -965,6 +975,11 @@
     "message": "!w அல்லது !gh போன்ற, இணையத்தை வேகமாக உலாவ உதவும் bangs பட்டியலை Helium பெறும். முடக்கப்பட்டால், bangs வேலை செய்யாது."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "!w அல்லது !gh போன்ற, இணையத்தை வேகமாக உலாவ உதவும் bangs பட்டியலை Spectra பெறும். முடக்கப்பட்டால், bangs வேலை செய்யாது."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
     "source": "Proxy extension downloads and updates",
     "message": "நீட்டிப்பு பதிவிறக்கங்கள் மற்றும் புதுப்பிப்புகளை ப்ராக்ஸி செய்"
@@ -973,6 +988,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
     "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
     "message": "இயக்கப்பட்டால், உங்கள் தனியுரிமையைப் பாதுகாக்க நீட்டிப்பு பதிவிறக்கங்கள் மற்றும் புதுப்பிப்புகளை Helium ப்ராக்ஸி செய்யும். முடக்கப்பட்டால், நீட்டிப்புகளைப் பதிவிறக்குவதும் புதுப்பிப்பதும் வேலை செய்யாது."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "இயக்கப்பட்டால், உங்கள் தனியுரிமையைப் பாதுகாக்க நீட்டிப்பு பதிவிறக்கங்கள் மற்றும் புதுப்பிப்புகளை Spectra ப்ராக்ஸி செய்யும். முடக்கப்பட்டால், நீட்டிப்புகளைப் பதிவிறக்குவதும் புதுப்பிப்பதும் வேலை செய்யாது."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
@@ -995,6 +1015,11 @@
     "message": "Helium தானாகவே புதுப்பிப்புகளைச் சரிபார்த்து அவற்றை நிறுவும். இதில் உலாவி மற்றும் கூறு புதுப்பிப்புகள் அடங்கும். சமீபத்திய அம்சங்கள் மற்றும் பாதுகாப்பு புதுப்பிப்புகளைப் பெறுவதை உறுதிசெய்ய இந்த அமைப்பை இயக்கத்தில் வைத்திருக்க பரிந்துரைக்கிறோம்."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra தானாகவே புதுப்பிப்புகளைச் சரிபார்த்து அவற்றை நிறுவும். இதில் உலாவி மற்றும் கூறு புதுப்பிப்புகள் அடங்கும். சமீபத்திய அம்சங்கள் மற்றும் பாதுகாப்பு புதுப்பிப்புகளைப் பெறுவதை உறுதிசெய்ய இந்த அமைப்பை இயக்கத்தில் வைத்திருக்க பரிந்துரைக்கிறோம்."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "தானியங்கி கூறு புதுப்பிப்புகளை அனுமதி"
@@ -1003,6 +1028,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium தானாகவே கூறு புதுப்பிப்புகளைச் சரிபார்த்து அவற்றை நிறுவும். இந்த அமைப்பை இயக்கத்தில் வைத்திருக்க பரிந்துரைக்கிறோம். Linux-இல், உலாவி புதுப்பிப்புகள் உங்கள் டிஸ்ட்ரோவின் தொகுப்பு மேலாளரால் கையாளப்படுகின்றன. குறைந்தபட்சம் வாரந்தோறும் Helium தொகுப்பு புதுப்பிப்புகளைச் சரிபார்க்கவும்."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra தானாகவே கூறு புதுப்பிப்புகளைச் சரிபார்த்து அவற்றை நிறுவும். இந்த அமைப்பை இயக்கத்தில் வைத்திருக்க பரிந்துரைக்கிறோம். Linux-இல், உலாவி புதுப்பிப்புகள் உங்கள் டிஸ்ட்ரோவின் தொகுப்பு மேலாளரால் கையாளப்படுகின்றன. குறைந்தபட்சம் வாரந்தோறும் Spectra தொகுப்பு புதுப்பிப்புகளைச் சரிபார்க்கவும்."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1015,6 +1045,11 @@
     "message": "கோரும்போது எழுத்துப்பிழை சரிபார்ப்புக்குப் பயன்படுத்தப்படும் அகராதிக் கோப்புகளை Helium பெறும். முடக்கப்பட்டால், எழுத்துப்பிழை சரிபார்ப்பு வேலை செய்யாது."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "கோரும்போது எழுத்துப்பிழை சரிபார்ப்புக்குப் பயன்படுத்தப்படும் அகராதிக் கோப்புகளை Spectra பெறும். முடக்கப்பட்டால், எழுத்துப்பிழை சரிபார்ப்பு வேலை செய்யாது."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "Helium சேவைகளின் உங்கள் சொந்த நிகழ்வைப் பயன்படுத்து"
@@ -1023,6 +1058,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "முன்னரே ஹோஸ்ட் செய்யப்பட்ட சேவையகத்திற்குப் பதிலாக, Helium சேவைகளின் உங்கள் சொந்த நிகழ்வை ஹோஸ்ட் செய்து உங்கள் உலாவியில் பயன்படுத்தலாம். உங்களிடம் ஒன்று இருந்தால், அதை Helium அமைப்புகளில் அமைக்கலாம்."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "முன்னரே ஹோஸ்ட் செய்யப்பட்ட சேவையகத்திற்குப் பதிலாக, Helium சேவைகளின் உங்கள் சொந்த நிகழ்வை ஹோஸ்ட் செய்து உங்கள் உலாவியில் பயன்படுத்தலாம். உங்களிடம் ஒன்று இருந்தால், அதை Spectra அமைப்புகளில் அமைக்கலாம்."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1340,6 +1380,11 @@
     "message": "உங்கள் விருப்பத்திற்கேற்ப Helium ஐ அமைத்து, பிற உலாவிகளிலிருந்து தரவை இறக்குமதி செய்யுங்கள். உங்களுக்கு ஏற்றபடி மாற்றிக்கொள்ளுங்கள் அல்லது நேரடியாக உலாவத் தொடங்குங்கள்."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "உங்கள் விருப்பத்திற்கேற்ப Spectra ஐ அமைத்து, பிற உலாவிகளிலிருந்து தரவை இறக்குமதி செய்யுங்கள். உங்களுக்கு ஏற்றபடி மாற்றிக்கொள்ளுங்கள் அல்லது நேரடியாக உலாவத் தொடங்குங்கள்."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "இயல்புநிலைகளைப் பயன்படுத்தினால், Helium சேவைகள் தானாகவே இயக்கப்படும்."
@@ -1348,6 +1393,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "அமைவு முடிந்தது. Helium ஐத் தேர்ந்தெடுத்ததற்கு நன்றி. இணையத்தை மீண்டும் ரசிக்க வேண்டிய நேரம் இது."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "அமைவு முடிந்தது. Spectra ஐத் தேர்ந்தெடுத்ததற்கு நன்றி. இணையத்தை மீண்டும் ரசிக்க வேண்டிய நேரம் இது."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1365,9 +1415,19 @@
     "message": "சிறந்த தனியுரிமை, வேகம் மற்றும் வசதி. அனைத்தும் ஒரே கிளிக்கில். இணைப்புகளை இயல்பாகவே Helium இல் திறக்க விரும்புகிறீர்களா?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "சிறந்த தனியுரிமை, வேகம் மற்றும் வசதி. அனைத்தும் ஒரே கிளிக்கில். இணைப்புகளை இயல்பாகவே Spectra இல் திறக்க விரும்புகிறீர்களா?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium இல் உள்ளமைந்த கடவுச்சொல் மேலாளர் இல்லை. Web Store இலிருந்து ஒன்றை நிறுவ விரும்புகிறீர்களா?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra இல் உள்ளமைந்த கடவுச்சொல் மேலாளர் இல்லை. Web Store இலிருந்து ஒன்றை நிறுவ விரும்புகிறீர்களா?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1383,6 +1443,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "பிரபலமான, கட்டண, மூடிய மூல கடவுச்சொல் மேலாளர். ஐரோப்பா அல்லது அமெரிக்காவில் தரவைச் சேமிக்கலாம். கூடுதல் உள்ளமைவு இல்லாமல் Helium உடன் சரியாகச் செயல்படாமல் போகலாம்."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "பிரபலமான, கட்டண, மூடிய மூல கடவுச்சொல் மேலாளர். ஐரோப்பா அல்லது அமெரிக்காவில் தரவைச் சேமிக்கலாம். கூடுதல் உள்ளமைவு இல்லாமல் Spectra உடன் சரியாகச் செயல்படாமல் போகலாம்."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

@@ -905,6 +905,11 @@
     "message": "Helium ছেটআপ"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Spectra ছেটআপ"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "ডিফল্ট ব্যৱহাৰ কৰক"
@@ -1025,6 +1030,11 @@
     "message": "আপুনি Helium সেৱাসমূহৰ নিজৰ ইনষ্টেন্স হ'ষ্ট কৰি প্ৰি-হ'ষ্ট কৰা ছাৰ্ভাৰৰ পৰিৱৰ্তে আপোনাৰ ব্ৰাউজাৰত ব্যৱহাৰ কৰিব পাৰে। আপোনাৰ ওচৰত এটা থাকিলে, আপুনি ইয়াক Helium ছেটিংছত ছেট কৰিব পাৰে।"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "আপুনি Helium সেৱাসমূহৰ নিজৰ ইনষ্টেন্স হ'ষ্ট কৰি প্ৰি-হ'ষ্ট কৰা ছাৰ্ভাৰৰ পৰিৱৰ্তে আপোনাৰ ব্ৰাউজাৰত ব্যৱহাৰ কৰিব পাৰে। আপোনাৰ ওচৰত এটা থাকিলে, আপুনি ইয়াক Spectra ছেটিংছত ছেট কৰিব পাৰে।"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
     "source": "A privacy-first search engine which doesn't profile or track you.",
     "message": "এটা গোপনীয়তা-প্ৰথম সন্ধান ইঞ্জিন যিয়ে আপোনাক প্ৰ'ফাইল বা ট্ৰেক নকৰে।"
@@ -1068,6 +1078,11 @@
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "এতিয়াৰ বাবে কেৱল Helium চাই আছোঁ।"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "এতিয়াৰ বাবে কেৱল Spectra চাই আছোঁ।"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1340,6 +1355,11 @@
     "message": "আপোনাৰ পছন্দ অনুসৰি Helium ছেট আপ কৰক আৰু আন ব্ৰাউজাৰৰ পৰা ডেটা আমদানি কৰক। ইয়াক নিজৰ মনৰ দৰে সজাই লওক বা পোনে পোনে ব্ৰাউজিং আৰম্ভ কৰক।"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "আপোনাৰ পছন্দ অনুসৰি Spectra ছেট আপ কৰক আৰু আন ব্ৰাউজাৰৰ পৰা ডেটা আমদানি কৰক। ইয়াক নিজৰ মনৰ দৰে সজাই লওক বা পোনে পোনে ব্ৰাউজিং আৰম্ভ কৰক।"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "আপুনি ডিফল্ট ছেটিংছ ব্যৱহাৰ কৰিলে, Helium সেৱাসমূহ স্বয়ংক্ৰিয়ভাৱে সক্ষম হ’ব।"
@@ -1348,6 +1368,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "ছেটআপ সম্পূৰ্ণ হ’ল, Helium বাছনি কৰাৰ বাবে ধন্যবাদ। এতিয়া আকৌ ইণ্টাৰনেট উপভোগ কৰাৰ সময়।"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "ছেটআপ সম্পূৰ্ণ হ’ল, Spectra বাছনি কৰাৰ বাবে ধন্যবাদ। এতিয়া আকৌ ইণ্টাৰনেট উপভোগ কৰাৰ সময়।"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",

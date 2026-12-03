@@ -1367,9 +1367,19 @@
     "message": "Več zasebnosti, hitrosti in udobja. Vse z enim klikom. Želite, da se povezave privzeto odpirajo v brskalniku Helium?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "Več zasebnosti, hitrosti in udobja. Vse z enim klikom. Želite, da se povezave privzeto odpirajo v brskalniku Spectra?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium nima vgrajenega upravitelja gesel. Ga želite namestiti iz spletne trgovine?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra nima vgrajenega upravitelja gesel. Ga želite namestiti iz spletne trgovine?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1385,6 +1395,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "Priljubljen, plačljiv in zaprtokodni upravitelj gesel. Ponuja shranjevanje podatkov v Evropi ali ZDA. Brez dodatnih nastavitev morda ne bo pravilno deloval v brskalniku Helium."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "Priljubljen, plačljiv in zaprtokodni upravitelj gesel. Ponuja shranjevanje podatkov v Evropi ali ZDA. Brez dodatnih nastavitev morda ne bo pravilno deloval v brskalniku Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

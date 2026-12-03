@@ -905,6 +905,11 @@
     "message": "Usanidi wa Helium"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
+    "source": "Spectra Setup",
+    "message": "Usanidi wa Spectra"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
     "source": "Use defaults",
     "message": "Tumia chaguo-msingi"
@@ -928,6 +933,11 @@
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
     "source": "Meet Helium",
     "message": "Kutana na Helium"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
+    "source": "Meet Spectra",
+    "message": "Kutana na Spectra"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -955,6 +965,11 @@
     "message": "Huduma za Helium hutoa utendaji wa ziada, kama vile: vipakuzi vya viendelezi, !bangs asili, masasisho ya orodha za vichujio, na masasisho ya kivinjari. Zinapozimwa, hakuna kipengele chochote kati ya hivi kitakachofanya kazi, lakini Helium haitafanya maombi yoyote ya wavuti."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Spectra will not make any web requests.",
+    "message": "Huduma za Helium hutoa utendaji wa ziada, kama vile: vipakuzi vya viendelezi, !bangs asili, masasisho ya orodha za vichujio, na masasisho ya kivinjari. Zinapozimwa, hakuna kipengele chochote kati ya hivi kitakachofanya kazi, lakini Spectra haitafanya maombi yoyote ya wavuti."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_TITLE",
     "source": "Allow downloading the !bangs list",
     "message": "Ruhusu kupakua orodha ya !bangs"
@@ -963,6 +978,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
     "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
     "message": "Helium itapakua orodha ya bangs zinazokusaidia kuvinjari Intaneti kwa haraka zaidi, kama vile !w au !gh. Zinapozimwa, bangs hazitafanya kazi."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
+    "source": "Spectra will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Spectra itapakua orodha ya bangs zinazokusaidia kuvinjari Intaneti kwa haraka zaidi, kama vile !w au !gh. Zinapozimwa, bangs hazitafanya kazi."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -975,6 +995,11 @@
     "message": "Inapowashwa, Helium itatumia proksi kwa vipakuzi na masasisho ya viendelezi ili kulinda faragha yako. Inapozimwa, kupakua na kusasisha viendelezi hakutafanya kazi."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
+    "source": "When enabled, Spectra will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Inapowashwa, Spectra itatumia proksi kwa vipakuzi na masasisho ya viendelezi ili kulinda faragha yako. Inapozimwa, kupakua na kusasisha viendelezi hakutafanya kazi."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
     "source": "Allow downloading filter lists for uBlock Origin",
     "message": "Ruhusu kupakua orodha za vichujio kwa uBlock Origin"
@@ -983,6 +1008,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
     "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
     "message": "Helium itapakua orodha mpya za vichujio kwa uBlock Origin. Maombi yote kwa orodha yanatumia proksi ili kulinda faragha yako. Inapozimwa, orodha za vichujio chaguo-msingi zitapakiwa kutoka kwenye hifadhi ya ndani, ambazo husasishwa pamoja na Helium pekee. Orodha za vichujio za hiari zitaombwa bila kutumia proksi."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
+    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
+    "message": "Spectra itapakua orodha mpya za vichujio kwa uBlock Origin. Maombi yote kwa orodha yanatumia proksi ili kulinda faragha yako. Inapozimwa, orodha za vichujio chaguo-msingi zitapakiwa kutoka kwenye hifadhi ya ndani, ambazo husasishwa pamoja na Spectra pekee. Orodha za vichujio za hiari zitaombwa bila kutumia proksi."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -995,6 +1025,11 @@
     "message": "Helium itakagua masasisho kiotomatiki na kuyasakinisha. Hii inajumuisha masasisho ya kivinjari na ya vijenzi. Tunapendekeza kuweka mpangilio huu ukiwa umewashwa ili kuhakikisha unapata vipengele vipya na masasisho ya usalama."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
+    "source": "Spectra will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Spectra itakagua masasisho kiotomatiki na kuyasakinisha. Hii inajumuisha masasisho ya kivinjari na ya vijenzi. Tunapendekeza kuweka mpangilio huu ukiwa umewashwa ili kuhakikisha unapata vipengele vipya na masasisho ya usalama."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
     "source": "Allow automatic component updates",
     "message": "Ruhusu masasisho ya vijenzi kiotomatiki"
@@ -1003,6 +1038,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
     "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
     "message": "Helium itakagua masasisho ya vijenzi kiotomatiki na kuyasakinisha. Tunapendekeza kuweka mpangilio huu ukiwa umewashwa. Kwenye Linux, masasisho ya kivinjari yanashughulikiwa na kidhibiti vifurushi cha distro yako. Tafadhali kagua masasisho ya kifurushi cha Helium angalau kila wiki."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
+    "source": "Spectra will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Spectra package updates at least every week.",
+    "message": "Spectra itakagua masasisho ya vijenzi kiotomatiki na kuyasakinisha. Tunapendekeza kuweka mpangilio huu ukiwa umewashwa. Kwenye Linux, masasisho ya kivinjari yanashughulikiwa na kidhibiti vifurushi cha distro yako. Tafadhali kagua masasisho ya kifurushi cha Spectra angalau kila wiki."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1015,6 +1055,11 @@
     "message": "Helium itapakua faili za kamusi zinazotumika kwa ukaguzi wa tahajia zinapoombwa. Inapozimwa, ukaguzi wa tahajia hautafanya kazi."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
+    "source": "Spectra will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Spectra itapakua faili za kamusi zinazotumika kwa ukaguzi wa tahajia zinapoombwa. Inapozimwa, ukaguzi wa tahajia hautafanya kazi."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
     "source": "Use your own instance of Helium services",
     "message": "Tumia seva yako mwenyewe ya huduma za Helium"
@@ -1023,6 +1068,11 @@
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
     "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "Unaweza kupangisha seva yako mwenyewe ya huduma za Helium na kuitumia katika kivinjari chako badala ya seva iliyopangishwa awali. Ukiwa nayo, unaweza kuiweka katika mipangilio ya Helium."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Spectra settings.",
+    "message": "Unaweza kupangisha seva yako mwenyewe ya huduma za Helium na kuitumia katika kivinjari chako badala ya seva iliyopangishwa awali. Ukiwa nayo, unaweza kuiweka katika mipangilio ya Spectra."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_PRIVATE",
@@ -1060,14 +1110,29 @@
     "message": "Uko tayari kuhamia Helium?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
+    "source": "Ready to switch to Spectra?",
+    "message": "Uko tayari kuhamia Spectra?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
     "source": "Make Helium my default browser.",
     "message": "Fanya Helium kuwa kivinjari changu chaguo-msingi."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
+    "source": "Make Spectra my default browser.",
+    "message": "Fanya Spectra kuwa kivinjari changu chaguo-msingi."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
     "source": "Just trying Helium for now.",
     "message": "Ninajaribu tu Helium kwa sasa."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
+    "source": "Just trying Spectra for now.",
+    "message": "Ninajaribu tu Spectra kwa sasa."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1340,6 +1405,11 @@
     "message": "Sanidi Helium kulingana na mapendeleo yako na ulete data kutoka vivinjari vingine. Ifanye ikufae au anza kuvinjari moja kwa moja."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
+    "source": "Configure Spectra to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "Sanidi Spectra kulingana na mapendeleo yako na ulete data kutoka vivinjari vingine. Ifanye ikufae au anza kuvinjari moja kwa moja."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
     "source": "If you use defaults, Helium services will be automatically enabled.",
     "message": "Ukitumia chaguo-msingi, huduma za Helium zitawashwa kiotomatiki."
@@ -1348,6 +1418,11 @@
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
     "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
     "message": "Usanidi umekamilika, asante kwa kuchagua Helium. Ni wakati wa kufurahia intaneti tena."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
+    "source": "The setup is complete, thank you for choosing Spectra. Time to enjoy the internet again.",
+    "message": "Usanidi umekamilika, asante kwa kuchagua Spectra. Ni wakati wa kufurahia intaneti tena."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1365,9 +1440,19 @@
     "message": "Faragha, kasi na urahisi bora zaidi. Yote kwa mbofyo mmoja. Ungependa viungo vifunguke katika Helium kwa chaguo-msingi?"
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Spectra by default?",
+    "message": "Faragha, kasi na urahisi bora zaidi. Yote kwa mbofyo mmoja. Ungependa viungo vifunguke katika Spectra kwa chaguo-msingi?"
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
     "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
     "message": "Helium haina kidhibiti nywila kilichojengewa ndani. Ungependa kusakinisha kimoja kutoka Web Store?"
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
+    "source": "Spectra doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Spectra haina kidhibiti nywila kilichojengewa ndani. Ungependa kusakinisha kimoja kutoka Web Store?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1383,6 +1468,11 @@
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
     "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
     "message": "Kidhibiti nywila maarufu, kinacholipiwa, na cha chanzo funge. Hutoa hifadhi ya data Ulaya au Marekani. Huenda kisifanye kazi vizuri na Helium bila usanidi wa ziada."
+  },
+  {
+    "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Spectra without extra configuration.",
+    "message": "Kidhibiti nywila maarufu, kinacholipiwa, na cha chanzo funge. Hutoa hifadhi ya data Ulaya au Marekani. Huenda kisifanye kazi vizuri na Spectra bila usanidi wa ziada."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",
