@@ -1006,6 +1006,11 @@
     "message": "Helium će dohvatiti svježe filtarske popise za uBlock Origin. Svi zahtjevi za popisima usmjeravaju se putem proxyja radi zaštite vaše privatnosti. Kada je onemogućeno, zadani filtarski popisi učitat će se iz lokalne pohrane te se ažuriraju samo uz Helium. Neobavezni filtarski popisi zatražit će se bez proxyja."
   },
   {
+    "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
+    "source": "Spectra will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Spectra. Optional filter lists will be requested without proxying.",
+    "message": "Spectra će dohvatiti svježe filtarske popise za uBlock Origin. Svi zahtjevi za popisima usmjeravaju se putem proxyja radi zaštite vaše privatnosti. Kada je onemogućeno, zadani filtarski popisi učitat će se iz lokalne pohrane te se ažuriraju samo uz Spectru. Neobavezni filtarski popisi zatražit će se bez proxyja."
+  },
+  {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
     "source": "Allow automatic browser updates",
     "message": "Dopusti automatska ažuriranja preglednika"
