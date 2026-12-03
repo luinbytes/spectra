@@ -153,15 +153,54 @@
    Popular, paid, and closed-source password manager. Stores data in Europe. Known for aggressive upselling tactics.
 --- a/components/helium_onboarding/index.html
 +++ b/components/helium_onboarding/index.html
-@@ -5,7 +5,7 @@
+@@ -3,9 +3,9 @@
+ 
+ <head>
      <meta charset="UTF-8" />
-     <link rel="icon" type="image/png" href="/favicon.png" />
+-    <link rel="icon" type="image/png" href="/favicon.png" />
++    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 -    <title>Helium Setup</title>
 +    <title>Spectra Setup</title>
  </head>
  
  <body>
+--- /dev/null
++++ b/components/helium_onboarding/public/favicon.svg
+@@ -0,0 +1,5 @@
++<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
++  <title>Spectra Found line redraw</title>
++  <rect x="12" y="12" width="488" height="488" rx="100" fill="#F1ECE2" stroke="#0F4C5C" stroke-width="24"/>
++  <path fill="#0F4C5C" d="M288 87.003 A172 172 0 1 0 288 424.997 Z M352 113.283 A172 172 0 0 1 352 398.717 Z"/>
++</svg>
+--- a/components/helium_onboarding/src/components/BrowserImportGraphic.svelte
++++ b/components/helium_onboarding/src/components/BrowserImportGraphic.svelte
+@@ -35,9 +35,10 @@
+ 
+ <div class={["browser-reveal", { collapsed: !visible }]} aria-hidden="true">
+     <div class="icon-stage">
++        <!-- Spectra app icon (docs/logo-directions/b-found-line-redraw.svg) -->
+         <img
+-            class="browser-icon helium-icon"
+-            src={browserIcons.helium}
++            class="browser-icon helium-icon spectra-icon"
++            src="/favicon.svg"
+             alt=""
+             draggable="false"
+         />
+@@ -120,6 +121,12 @@
+         z-index: 200;
+     }
+ 
++    /* The Spectra tile fills its canvas; match the inset of the other icons. */
++    .spectra-icon {
++        box-sizing: border-box;
++        padding: calc(var(--size-px) * 0.1);
++    }
++
+     @keyframes browser-reveal {
+         from {
+             opacity: 0;
 --- /dev/null
 +++ b/components/helium_onboarding/src/components/SpectraLogo.svelte
 @@ -0,0 +1,43 @@
